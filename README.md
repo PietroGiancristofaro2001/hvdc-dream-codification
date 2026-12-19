@@ -45,7 +45,7 @@ are deliberately not copied here: the report is the only place they live.
 | TAPT | span corruption or next-token training on uncoded dreams, before any code is seen | `hvdc/tapt/` |
 | Fine-tuning | LoRA on NF4 4-bit weights with bfloat16 compute, the same recipe for T5Gemma 2 4B-4B, Gemma 3 4B and Gemma 4 12B | `hvdc/finetune/` |
 | Self-training | the first model labels 10,000 silver dreams; a fresh student learns from gold and silver, weighted per category | `hvdc/selftrain/` |
-| Evaluation | corpus-level macro F1 with partial credit, five seeds per configuration, paired bootstrap over dreams | `hvdc/eval/`, `hvdc/final/` |
+| Evaluation | corpus-level macro F1 on exact codes (structural metrics give partial credit separately), five seeds per configuration, paired bootstrap over dreams | `hvdc/eval/`, `hvdc/final/` |
 | Explanations | which sentence produced each code, validated by faithfulness metrics (NAOPC) rather than by eye | `hvdc/xai/` |
 
 Every choice, and the reason for it, is in [`docs/knowledge_base.md`](docs/knowledge_base.md).
