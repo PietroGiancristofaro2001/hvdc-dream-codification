@@ -1,0 +1,1002 @@
+[
+  {
+    "dream_id": "norms-m_0406",
+    "codes": {
+      "char": ["1MOA"],
+      "agg": [],
+      "fri": ["1MOA>D"],
+      "sex": [],
+      "emot": [],
+      "mf": ["M1,D"],
+      "mod": ["E-", "C-", "S+", "T-"],
+      "obj": ["AR", "HH", "AD"],
+      "act": ["M,D", "P,D"],
+      "set": ["IF"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1MOA", "1MOA>D", "M1,D", "E-", "C-", "S+", "T-", "AR", "HH", "AD", "M,D", "P,D", "IF", "D"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0407",
+    "codes": {
+      "char": ["2MUA", "1MKA", "1MUA", "1FMA"],
+      "agg": ["DA7>1MKA", "1MKA A8>D"],
+      "fri": ["1MUA>D"],
+      "sex": [],
+      "emot": ["HA,D", "SD,D", "CO,D"],
+      "mf": ["M6,1MKA"],
+      "mod": [],
+      "obj": ["TR", "IW", "AV", "AD"],
+      "act": ["M,D+2MUA", "S,D", "V>D,1MKA", "V>D,1MUA", "P,D"],
+      "set": ["OQ", "IF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "1MKA", "1MUA", "1FMA", "DA7>1MKA", "1MKA A8>D", "1MUA>D", "HA,D", "SD,D", "CO,D", "M6,1MKA", "TR", "IW", "AV", "AD", "M,D+2MUA", "S,D", "V>D,1MKA", "V>D,1MUA", "P,D", "OQ", "IF"],
+    "n_codes": 22
+  },
+  {
+    "dream_id": "norms-m_0408",
+    "codes": {
+      "char": ["1MRA", "1MKA"],
+      "agg": [],
+      "fri": ["1MRA>D", "1MKA>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["S+"],
+      "obj": ["FO", "HH", "AR"],
+      "act": ["V>D,1MRA", "V>D,1MKA", "P,1MKA", "M,1MKA"],
+      "set": ["IF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MRA", "1MKA", "1MRA>D", "1MKA>D", "S+", "FO", "HH", "AR", "V>D,1MRA", "V>D,1MKA", "P,1MKA", "M,1MKA", "IF"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0409",
+    "codes": {
+      "char": ["2JUA", "1FUA"],
+      "agg": [],
+      "fri": [],
+      "sex": ["DS4>1FUA"],
+      "emot": ["CO,D"],
+      "mf": [],
+      "mod": ["E-"],
+      "obj": ["AR", "HH"],
+      "act": ["M,D", "P,D+1FUA"],
+      "set": ["OU", "IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "1FUA", "DS4>1FUA", "CO,D", "E-", "AR", "HH", "M,D", "P,D+1FUA", "OU", "IU"],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "norms-m_0410",
+    "codes": {
+      "char": ["1FUA"],
+      "agg": [],
+      "fri": ["DF6>1FUA"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["AR", "HH"],
+      "act": ["M,D+1FUA", "V>1FUA,D", "C,D"],
+      "set": ["OQ", "IF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FUA", "DF6>1FUA", "AR", "HH", "M,D+1FUA", "V>1FUA,D", "C,D", "OQ", "IF"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0411",
+    "codes": {
+      "char": ["1FUA", "2MUA"],
+      "agg": ["2MUA A7>1FUA", "DA7>2MUA", "2MUA A7>D"],
+      "fri": ["DF2>1FUA"],
+      "sex": [],
+      "emot": ["HA,D"],
+      "mf": ["M5,D"],
+      "mod": [],
+      "obj": ["FO", "IW"],
+      "act": ["M,2MUA", "V>D,2MUA", "P,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FUA", "2MUA", "2MUA A7>1FUA", "DA7>2MUA", "2MUA A7>D", "DF2>1FUA", "HA,D", "M5,D", "FO", "IW", "M,2MUA", "V>D,2MUA", "P,D", "IU"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0412",
+    "codes": {
+      "char": ["1FUA"],
+      "agg": [],
+      "fri": [],
+      "sex": ["DS5=1FUA"],
+      "emot": [],
+      "mf": [],
+      "mod": ["T+", "C+"],
+      "obj": ["NA"],
+      "act": ["M,1FUA", "S,D"],
+      "set": ["OF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FUA", "DS5=1FUA", "T+", "C+", "NA", "M,1FUA", "S,D", "OF"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0413",
+    "codes": {
+      "char": ["2MUA", "1MUA"],
+      "agg": ["2MUA A7>D", "1MUA A4>D"],
+      "fri": ["1MUA>D"],
+      "sex": [],
+      "emot": [],
+      "mf": ["M3,D"],
+      "mod": ["T-", "I+"],
+      "obj": ["ST", "IW", "TR"],
+      "act": ["M,2MUA", "P,D", "S,D"],
+      "set": ["OF"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "1MUA", "2MUA A7>D", "1MUA A4>D", "1MUA>D", "M3,D", "T-", "I+", "ST", "IW", "TR", "M,2MUA", "P,D", "S,D", "OF", "D"],
+    "n_codes": 16
+  },
+  {
+    "dream_id": "norms-m_0414",
+    "codes": {
+      "char": ["1FKA", "1MUA"],
+      "agg": ["1MUA A7>1FKA", "DA7>1MUA"],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["S+", "E-"],
+      "obj": ["AE"],
+      "act": ["M,D", "P,D+1MUA", "S,2JUA"],
+      "set": ["IU"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FKA", "1MUA", "1MUA A7>1FKA", "DA7>1MUA", "S+", "E-", "AE", "M,D", "P,D+1MUA", "S,2JUA", "IU", "D"],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0415",
+    "codes": {
+      "char": ["1FKA"],
+      "agg": [],
+      "fri": ["DF6>1FKA"],
+      "sex": ["DS5>1FKA"],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["NA", "BS"],
+      "act": ["M,D", "P,D+1FKA"],
+      "set": ["OF"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1FKA", "DF6>1FKA", "DS5>1FKA", "NA", "BS", "M,D", "P,D+1FKA", "OF", "D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0416",
+    "codes": {
+      "char": ["2JUA", "1MRA"],
+      "agg": ["2MOA A6>2JUA"],
+      "fri": ["1MRA>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["CL", "IT"],
+      "act": ["M,D", "P,D", "M,1MRA"],
+      "set": ["IU"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "1MRA", "2MOA A6>2JUA", "1MRA>D", "CL", "IT", "M,D", "P,D", "M,1MRA", "IU", "D"],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "norms-m_0417",
+    "codes": {
+      "char": ["1MUA", "2MUA"],
+      "agg": ["1MUA A5>D"],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M4,D"],
+      "mod": [],
+      "obj": ["TR"],
+      "act": ["M,D", "M,1MUA", "V>2MUA,D", "S,D"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MUA", "2MUA", "1MUA A5>D", "M4,D", "TR", "M,D", "M,1MUA", "V>2MUA,D", "S,D", "OQ"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0418",
+    "codes": {
+      "char": ["2JUA", "1FUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M2,D+2JUA+1FUA"],
+      "mod": ["V+", "S+"],
+      "obj": ["TR", "NA", "ST"],
+      "act": ["L,D+2JUA+1FUA"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "1FUA", "M2,D+2JUA+1FUA", "V+", "S+", "TR", "NA", "ST", "L,D+2JUA+1FUA", "OQ"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0419",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M3,D"],
+      "mod": [],
+      "obj": ["TR"],
+      "act": ["L,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["AP,D", "M3,D", "TR", "L,D", "IU"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "norms-m_0420",
+    "codes": {
+      "char": ["2MUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M3,D"],
+      "mod": ["S+"],
+      "obj": ["TR", "NA"],
+      "act": ["P,D+2MUA"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "AP,D", "M3,D", "S+", "TR", "NA", "P,D+2MUA", "OQ"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0421",
+    "codes": {
+      "char": ["1MKC", "1FUA"],
+      "agg": ["DA3>1MKC", "DA2>1FUA"],
+      "fri": ["DS3>1FUA", "DS3>1FUA"],
+      "sex": [],
+      "emot": ["AN,D", "AP,D"],
+      "mf": [],
+      "mod": ["E+"],
+      "obj": ["AR", "AD"],
+      "act": ["M,D", "M,1MKC", "V>1FUA,D", "V>D,1FUA"],
+      "set": ["OQ", "IU"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MKC", "1FUA", "DA3>1MKC", "DA2>1FUA", "DS3>1FUA", "DS3>1FUA", "AN,D", "AP,D", "E+", "AR", "AD", "M,D", "M,1MKC", "V>1FUA,D", "V>D,1FUA", "OQ", "IU", "D"],
+    "n_codes": 18
+  },
+  {
+    "dream_id": "norms-m_0422",
+    "codes": {
+      "char": ["1MOA", "1MKA"],
+      "agg": ["1MOA A3>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["CO,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["CL", "AR"],
+      "act": ["V>D,1MOA", "V=D,1MKA"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1MOA", "1MKA", "1MOA A3>D", "CO,D", "CL", "AR", "V>D,1MOA", "V=D,1MKA", "IU", "D"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0423",
+    "codes": {
+      "char": ["1MKA", "2FUA"],
+      "agg": [],
+      "fri": ["DF2>2FUA", "1MKA F2>2FUA"],
+      "sex": [],
+      "emot": ["SD,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["FO", "IR"],
+      "act": ["M,D+1MKA", "P,D", "S,D"],
+      "set": ["OQ", "IU"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1MKA", "2FUA", "DF2>2FUA", "1MKA F2>2FUA", "SD,D", "FO", "IR", "M,D+1MKA", "P,D", "S,D", "OQ", "IU", "D"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0424",
+    "codes": {
+      "char": ["1MFA", "1MBA", "2JUA", "1FUA"],
+      "agg": ["2JUA A2>Q", "1MBA A2>Q"],
+      "fri": [],
+      "sex": ["DS2>1FUA"],
+      "emot": ["AN,2JUA"],
+      "mf": ["M1,D+1MFA"],
+      "mod": ["S+"],
+      "obj": ["TR", "AR", "RG"],
+      "act": ["M,D+1MFA", "L,D+1MFA", "V>D,2MOA", "V>2JUA,1MBA", "M,D+1FUA"],
+      "set": ["IU", "OQ"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MFA", "1MBA", "2JUA", "1FUA", "2JUA A2>Q", "1MBA A2>Q", "DS2>1FUA", "AN,2JUA", "M1,D+1MFA", "S+", "TR", "AR", "RG", "M,D+1MFA", "L,D+1MFA", "V>D,2MOA", "V>2JUA,1MBA", "M,D+1FUA", "IU", "OQ", "D"],
+    "n_codes": 21
+  },
+  {
+    "dream_id": "norms-m_0425",
+    "codes": {
+      "char": ["2JUA", "1MBA"],
+      "agg": ["1MBA A3>2JUA"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["IR", "RG"],
+      "act": ["S,D+2JUA", "P,1MBA"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "1MBA", "1MBA A3>2JUA", "AP,D", "IR", "RG", "S,D+2JUA", "P,1MBA", "IU"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0426",
+    "codes": {
+      "char": ["2JUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M4,Q"],
+      "mod": ["S+"],
+      "obj": ["AR", "AD", "IT"],
+      "act": ["S,D", "A,D", "C,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "M4,Q", "S+", "AR", "AD", "IT", "S,D", "A,D", "C,D", "IU"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0427",
+    "codes": {
+      "char": ["1FUA", "1FUA"],
+      "agg": [],
+      "fri": ["DF2>1FUA"],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["AV", "TR", "AD"],
+      "act": ["M,D", "L,D", "V=D,1FUA", "C,D"],
+      "set": ["OQ", "IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FUA", "1FUA", "DF2>1FUA", "AP,D", "AV", "TR", "AD", "M,D", "L,D", "V=D,1FUA", "C,D", "OQ", "IU"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0428",
+    "codes": {
+      "char": ["2FUA", "1FOA"],
+      "agg": ["1FOA A2>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["SD,D"],
+      "mf": ["M5,2FUA"],
+      "mod": ["E-", "S-", "C+"],
+      "obj": ["CL", "BE", "AR"],
+      "act": ["S,D", "P,2FUA"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2FUA", "1FOA", "1FOA A2>D", "SD,D", "M5,2FUA", "E-", "S-", "C+", "CL", "BE", "AR", "S,D", "P,2FUA", "IU"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0429",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M1,D"],
+      "mod": ["C-"],
+      "obj": ["ST", "AM"],
+      "act": ["M,D"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["AP,D", "M1,D", "C-", "ST", "AM", "M,D", "OQ", "D"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0430",
+    "codes": {
+      "char": ["2JKA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M1,D"],
+      "mod": [],
+      "obj": ["AR"],
+      "act": ["V,D", "M,D"],
+      "set": ["IQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JKA", "AP,D", "M1,D", "AR", "V,D", "M,D", "IQ"],
+    "n_codes": 7
+  },
+  {
+    "dream_id": "norms-m_0431",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M4,D"],
+      "mod": [],
+      "obj": ["TR", "ST"],
+      "act": ["L,D", "M,D", "P,D"],
+      "set": ["OF"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["M4,D", "TR", "ST", "L,D", "M,D", "P,D", "OF", "D"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0432",
+    "codes": {
+      "char": ["1FWA"],
+      "agg": [],
+      "fri": ["DF4>1FWA"],
+      "sex": [],
+      "emot": ["AN,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["HH", "AR"],
+      "act": ["P,D", "P,1FWA"],
+      "set": ["IF"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1FWA", "DF4>1FWA", "AN,D", "HH", "AR", "P,D", "P,1FWA", "IF", "D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0433",
+    "codes": {
+      "char": ["2MUA", "1MUA"],
+      "agg": ["2MUA A6>D+2JUA", "2MUA A7>1MUA"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D", "AN,D"],
+      "mf": ["M5,1MUA"],
+      "mod": ["E-"],
+      "obj": ["FO", "AR", "RG"],
+      "act": ["P,D", "M,2MUA", "A,D", "S,D"],
+      "set": ["IU", "OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "1MUA", "2MUA A6>D+2JUA", "2MUA A7>1MUA", "AP,D", "AN,D", "M5,1MUA", "E-", "FO", "AR", "RG", "P,D", "M,2MUA", "A,D", "S,D", "IU", "OQ"],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0434",
+    "codes": {
+      "char": ["1FWA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M4,D"],
+      "mod": ["T-"],
+      "obj": ["TR", "AD"],
+      "act": ["L,D+1FWA", "A,D"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": ["D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1FWA", "AP,D", "M4,D", "T-", "TR", "AD", "L,D+1FWA", "A,D", "OQ", "D"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0435",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA,D"],
+      "mf": ["M4,D"],
+      "mod": ["C-", "T-"],
+      "obj": ["TR", "ST", "NA"],
+      "act": ["L,D", "A,D"],
+      "set": ["OG"],
+      "succ": [],
+      "gf": ["D"],
+      "fail": []
+    },
+    "all_codes_flat": ["HA,D", "M4,D", "C-", "T-", "TR", "ST", "NA", "L,D", "A,D", "OG", "D"],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "norms-m_0436",
+    "codes": {
+      "char": ["1FOA"],
+      "agg": [],
+      "fri": [],
+      "sex": ["DS4=1FOA", "DS5=1FOA"],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["FO", "CL", "AR"],
+      "act": ["L,D+1FOA", "P,D+1FOA", "V>1FOA,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FOA", "DS4=1FOA", "DS5=1FOA", "FO", "CL", "AR", "L,D+1FOA", "P,D+1FOA", "V>1FOA,D", "IU"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0437",
+    "codes": {
+      "char": ["2MUA", "1ANI"],
+      "agg": ["2MUA A3>D", "2MUA A5>D", "DA7>1ANI"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AN,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["MO", "MS", "HH"],
+      "act": ["P,D+2MUA", "V>D,2MUA", "C,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "1ANI", "2MUA A3>D", "2MUA A5>D", "DA7>1ANI", "AN,D", "MO", "MS", "HH", "P,D+2MUA", "V>D,2MUA", "C,D", "IU"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0438",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA,D", "SD,D"],
+      "mf": [],
+      "mod": ["D+", "D-"],
+      "obj": ["CL", "AR", "AD"],
+      "act": ["M,D", "P,D"],
+      "set": ["IU"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["HA,D", "SD,D", "D+", "D-", "CL", "AR", "AD", "M,D", "P,D", "IU", "D", "D"],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0439",
+    "codes": {
+      "char": ["1MOA"],
+      "agg": ["1MOA A3>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["SD,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["IT"],
+      "act": ["P,D", "V>D,1MOA", "V>1MOA,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1MOA", "1MOA A3>D", "SD,D", "IT", "P,D", "V>D,1MOA", "V>1MOA,D", "IU", "D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0440",
+    "codes": {
+      "char": ["1MOA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D"],
+      "mf": ["M6,Q", "M4,Q"],
+      "mod": [],
+      "obj": ["TR"],
+      "act": ["L,D+1MOA", "S,D", "M,D"],
+      "set": ["OQ", "IQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MOA", "AP,D", "M6,Q", "M4,Q", "TR", "L,D+1MOA", "S,D", "M,D", "OQ", "IQ"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0441",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["CL", "AR", "AD"],
+      "act": ["P,D", "S,D"],
+      "set": ["IQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["CL", "AR", "AD", "P,D", "S,D", "IQ"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "norms-m_0442",
+    "codes": {
+      "char": ["1FUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["FO", "AV"],
+      "act": ["M,D+1FUA", "P,D", "V>Q,D"],
+      "set": ["IU"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1FUA", "FO", "AV", "M,D+1FUA", "P,D", "V>Q,D", "IU", "D"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0443",
+    "codes": {
+      "char": ["2MUA", "1MUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["CM", "AR"],
+      "act": ["M,D", "A,D+2MUA", "P,1MUA"],
+      "set": ["IQ", "OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "1MUA", "CM", "AR", "M,D", "A,D+2MUA", "P,1MUA", "IQ", "OQ"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0444",
+    "codes": {
+      "char": ["1MKA", "2MUA"],
+      "agg": ["2MUA A8>2JUA", "2MUA A6>D+1MKA"],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["S+"],
+      "obj": ["IW", "TR", "NA"],
+      "act": ["M,D+1MKA", "S,D+1MKA", "C,D+1MKA"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MKA", "2MUA", "2MUA A8>2JUA", "2MUA A6>D+1MKA", "S+", "IW", "TR", "NA", "M,D+1MKA", "S,D+1MKA", "C,D+1MKA", "OQ"],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0445",
+    "codes": {
+      "char": ["2MUA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["TR", "NA", "RG"],
+      "act": ["L,D+2MUA", "V=D,2MUA"],
+      "set": ["OG"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MUA", "TR", "NA", "RG", "L,D+2MUA", "V=D,2MUA", "OG"],
+    "n_codes": 7
+  },
+  {
+    "dream_id": "norms-m_0446",
+    "codes": {
+      "char": ["1FKA", "1MUA"],
+      "agg": ["DA8>1FKA"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP,D", "HA,D"],
+      "mf": ["M6,1FKA"],
+      "mod": [],
+      "obj": ["TR", "MS"],
+      "act": ["L,D", "M,D", "S,D"],
+      "set": ["OQ", "IQ"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FKA", "1MUA", "DA8>1FKA", "AP,D", "HA,D", "M6,1FKA", "TR", "MS", "L,D", "M,D", "S,D", "OQ", "IQ", "D"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0447",
+    "codes": {
+      "char": ["1FUA"],
+      "agg": [],
+      "fri": [],
+      "sex": ["DS1>1FUA"],
+      "emot": [],
+      "mf": [],
+      "mod": ["E+"],
+      "obj": ["NA", "CL"],
+      "act": ["M,D+1FUA", "S,D"],
+      "set": ["OQ"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1FUA", "DS1>1FUA", "E+", "NA", "CL", "M,D+1FUA", "S,D", "OQ", "D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "norms-m_0448",
+    "codes": {
+      "char": ["2JUA", "2MOA"],
+      "agg": ["2MOA A6>D"],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M3,D"],
+      "mod": [],
+      "obj": ["TR", "ST", "AR", "AD"],
+      "act": ["M,D", "L,D", "A,D"],
+      "set": ["OQ", "IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "2MOA", "2MOA A6>D", "M3,D", "TR", "ST", "AR", "AD", "M,D", "L,D", "A,D", "OQ", "IU"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0449",
+    "codes": {
+      "char": ["2JUA", "2MOA"],
+      "agg": ["DA7>2JUA", "2MOA A6>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA,D"],
+      "mf": [],
+      "mod": [],
+      "obj": ["CL", "IW", "AR", "RG"],
+      "act": ["M,D", "S,D", "P,D"],
+      "set": ["OQ", "IU"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "2MOA", "DA7>2JUA", "2MOA A6>D", "HA,D", "CL", "IW", "AR", "RG", "M,D", "S,D", "P,D", "OQ", "IU"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0450",
+    "codes": {
+      "char": ["1MOA", "1FKA"],
+      "agg": [],
+      "fri": ["1MOA F2>D", "DF5>1FKA"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["S+", "S-", "C-"],
+      "obj": ["TR", "AR", "MO"],
+      "act": ["M,D", "L,D+1MOA", "V=D,1MOA", "L,D+1FKA", "V>1FKA,D"],
+      "set": ["IQ", "OQ", "IF"],
+      "succ": [],
+      "gf": [],
+      "fail": ["D"]
+    },
+    "all_codes_flat": ["1MOA", "1FKA", "1MOA F2>D", "DF5>1FKA", "S+", "S-", "C-", "TR", "AR", "MO", "M,D", "L,D+1MOA", "V=D,1MOA", "L,D+1FKA", "V>1FKA,D", "IQ", "OQ", "IF", "D"],
+    "n_codes": 19
+  },
+  {
+    "dream_id": "norms-m_0451",
+    "codes": {
+      "char": ["2JUA", "1FOA"],
+      "agg": [],
+      "fri": ["DF3>2JUA", "DF3>1FOA", "1FOA F2>D"],
+      "sex": [],
+      "emot": ["HA,D+1FOA"],
+      "mf": [],
+      "mod": ["C+", "S+"],
+      "obj": ["HH", "AR"],
+      "act": ["M,D", "P,D", "V=D,1FOA"],
+      "set": ["IQ"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JUA", "1FOA", "DF3>2JUA", "DF3>1FOA", "1FOA F2>D", "HA,D+1FOA", "C+", "S+", "HH", "AR", "M,D", "P,D", "V=D,1FOA", "IQ"],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0452",
+    "codes": {
+      "char": ["1MFA", "2FRA", "1MKA"],
+      "agg": [],
+      "fri": ["1MKA F3>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["S+"],
+      "obj": ["FO", "CM", "AR"],
+      "act": ["P,D", "V>D,1MFA", "V=D,1MKA", "V=1MKA,1MFA"],
+      "set": ["IF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MFA", "2FRA", "1MKA", "1MKA F3>D", "S+", "FO", "CM", "AR", "P,D", "V>D,1MFA", "V=D,1MKA", "V=1MKA,1MFA", "IF"],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0453",
+    "codes": {
+      "char": ["1MKA", "1MFA"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": ["TR", "RG"],
+      "act": ["M,D", "L,D", "V=D,1MKA", "V=D,1MFA"],
+      "set": ["OQ", "IF"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MKA", "1MFA", "TR", "RG", "M,D", "L,D", "V=D,1MKA", "V=D,1MFA", "OQ", "IF"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0454",
+    "codes": {
+      "char": ["1MKA", "2MKA", "1MKA", "5MPA"],
+      "agg": ["5MPA A7>1MKA+D"],
+      "fri": ["1MKA F4>5MPA"],
+      "sex": [],
+      "emot": [],
+      "mf": ["M4,TR", "M5,1MKA"],
+      "mod": ["S+"],
+      "obj": ["TR", "IW", "NA"],
+      "act": ["M,D+1MKA", "P,D", "L,D", "C,D+1MKA"],
+      "set": ["OQ"],
+      "succ": ["D"],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MKA", "2MKA", "1MKA", "5MPA", "5MPA A7>1MKA+D", "1MKA F4>5MPA", "M4,TR", "M5,1MKA", "S+", "TR", "IW", "NA", "M,D+1MKA", "P,D", "L,D", "C,D+1MKA", "OQ", "D"],
+    "n_codes": 18
+  },
+  {
+    "dream_id": "norms-m_0455",
+    "codes": {
+      "char": ["2MKA", "2ANI"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": ["T-", "C+"],
+      "obj": ["TR", "NA", "IT"],
+      "act": ["L,D+2MKA", "M,D+2MKA", "S,D+2MKA", "P,D"],
+      "set": ["OQ", "OG"],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2MKA", "2ANI", "T-", "C+", "TR", "NA", "IT", "L,D+2MKA", "M,D+2MKA", "S,D+2MKA", "P,D", "OQ", "OG"],
+    "n_codes": 13
+  }
+]

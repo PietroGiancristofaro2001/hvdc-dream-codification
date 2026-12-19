@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "quota_holdout": 0.05,
+  "n": {
+    "train": 16705,
+    "holdout": 880
+  },
+  "sha256": {
+    "train": "51a0ab65b97a5b9070287f755e8df8d32277216fdf64bd58b8818d85076cc664",
+    "holdout": "73f1b25c1f950e5cd111f0ec73fb5a197593875cd73f5b1a023dfbe57c4a5908"
+  }
+}

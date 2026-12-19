@@ -1,0 +1,125 @@
+{
+  "n_train": 1199,
+  "prevalenze": [
+    {
+      "categoria": "char",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 1155,
+      "prevalenza_pct": 96.3302752293578,
+      "istanze": 3420,
+      "max_codici_per_sogno": 14
+    },
+    {
+      "categoria": "fri",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 602,
+      "prevalenza_pct": 50.20850708924103,
+      "istanze": 1055,
+      "max_codici_per_sogno": 7
+    },
+    {
+      "categoria": "agg",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 514,
+      "prevalenza_pct": 42.86905754795663,
+      "istanze": 924,
+      "max_codici_per_sogno": 8
+    },
+    {
+      "categoria": "sex",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 123,
+      "prevalenza_pct": 10.258548790658882,
+      "istanze": 171,
+      "max_codici_per_sogno": 5
+    },
+    {
+      "categoria": "emot",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 599,
+      "prevalenza_pct": 49.95829858215179,
+      "istanze": 913,
+      "max_codici_per_sogno": 9
+    },
+    {
+      "categoria": "mf",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 450,
+      "prevalenza_pct": 37.53127606338616,
+      "istanze": 581,
+      "max_codici_per_sogno": 4
+    },
+    {
+      "categoria": "mod",
+      "sogni_annotati": 637,
+      "sogni_positivi": 523,
+      "prevalenza_pct": 82.10361067503925,
+      "istanze": 1615,
+      "max_codici_per_sogno": 15
+    },
+    {
+      "categoria": "obj",
+      "sogni_annotati": 637,
+      "sogni_positivi": 614,
+      "prevalenza_pct": 96.38932496075353,
+      "istanze": 3231,
+      "max_codici_per_sogno": 18
+    },
+    {
+      "categoria": "act",
+      "sogni_annotati": 637,
+      "sogni_positivi": 630,
+      "prevalenza_pct": 98.9010989010989,
+      "istanze": 3128,
+      "max_codici_per_sogno": 17
+    },
+    {
+      "categoria": "set",
+      "sogni_annotati": 637,
+      "sogni_positivi": 637,
+      "prevalenza_pct": 100.0,
+      "istanze": 835,
+      "max_codici_per_sogno": 5
+    },
+    {
+      "categoria": "succ",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 90,
+      "prevalenza_pct": 7.506255212677231,
+      "istanze": 95,
+      "max_codici_per_sogno": 2
+    },
+    {
+      "categoria": "gf",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 66,
+      "prevalenza_pct": 5.504587155963303,
+      "istanze": 67,
+      "max_codici_per_sogno": 2
+    },
+    {
+      "categoria": "fail",
+      "sogni_annotati": 1199,
+      "sogni_positivi": 98,
+      "prevalenza_pct": 8.17347789824854,
+      "istanze": 104,
+      "max_codici_per_sogno": 2
+    }
+  ],
+  "classi_rare": [
+    "gf",
+    "succ",
+    "fail"
+  ],
+  "cap_liste": {
+    "max_osservato_train": 18,
+    "categoria_del_massimo": "obj",
+    "margine": 2,
+    "cap": 36
+  },
+  "verifica_dev": {
+    "max_osservato_dev": 17,
+    "categoria_del_massimo": "act",
+    "sogni_troncati_dal_cap": 0
+  }
+}

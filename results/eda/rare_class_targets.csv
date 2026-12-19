@@ -1,0 +1,4 @@
+Type,Name,Prevalence_%,Train_Examples
+Category,SUCC,7.425474254742548,137
+Category,GF,5.420054200542006,100
+Category,FAIL,8.075880758807589,149

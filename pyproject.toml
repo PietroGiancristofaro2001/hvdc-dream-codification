@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hvdc-dream-codification"
+version = "1.0.0"
+description = "Automated Hall & Van de Castle coding of dream reports with fine-tuned small language models"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Pietro Giancristofaro" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.11",          # matching ottimale per le metriche a credito parziale
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "beautifulsoup4>=4.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pydantic>=2.0"]   # pydantic: hvdc.spike.schema, importato dai test
+# addestramento e spiegazioni (GPU): le versioni esatte sono in requirements-lock.txt
+train = [
+    "torch",
+    "transformers",
+    "peft",
+    "bitsandbytes",
+    "datasets",
+    "accelerate",
+]
+
+[project.urls]
+Homepage = "https://oniria-1ph.pages.dev"
+Repository = "https://github.com/PietroGiancristofaro2001/hvdc-dream-codification"
+Models = "https://huggingface.co/PietroGiancri/oniria-modelli"
+Preregistration = "https://osf.io/r8jsq/"
+
+[tool.setuptools.packages.find]
+include = ["hvdc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

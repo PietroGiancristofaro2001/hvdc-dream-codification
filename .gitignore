@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# DreamBank: non si ridistribuisce. Si richiede ai curatori e si mette qui (vedi README, "Data").
+data/raw/
+data/interim/
+data/processed/*
+!data/processed/tapt/
+data/processed/tapt/*
+!data/processed/tapt/TAPT_LOCK.json
+
+# pesi e adapter: un checkpoint non e' una sorgente
+checkpoints/
+*.safetensors
+*.bin
+*.gguf
+wandb/
+
+# segreti: non entrano qui in nessuna forma
+.env
+.env.*
+*.pem
+*.key
+huggingface_token*
+
+# XAI: le mappe per sogno restano sul cluster, il riassunto si versiona
+results/xai/*/*.jsonl
+results/xai/*/*_teste/
+results/xai/*/*_teste.npz
+results/xai/*/*_lucchetti/
+
+# log del cluster
+hpc/logs/*
+!hpc/logs/.gitignore
+
+# OS
+.DS_Store
+Thumbs.db

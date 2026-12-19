@@ -1,0 +1,13 @@
+# Gli script per il cluster girano su Linux: con i CRLF di Windows bash legge
+# "\r" in fondo a ogni riga e fallisce con errori che non lo nominano.
+*.sh     text eol=lf
+*.sbatch text eol=lf
+
+# File bloccati o immutabili: git non deve mai toccarne gli a capo, nemmeno se un
+# giorno qui comparisse `text=auto` o una config `core.autocrlf`. Gli split e
+# l'hold-out del TAPT sono protetti da impronte sui byte (quella del test e' nella
+# preregistrazione); data/raw e i batch della baseline non si rigenerano.
+data/raw/**                        -text
+data/splits/**                     -text
+data/processed/tapt/**             -text
+results/baseline/raw_batches/**    -text

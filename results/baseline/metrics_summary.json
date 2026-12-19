@@ -1,0 +1,927 @@
+{
+  "model": "baseline",
+  "label": "Claude Sonnet 4.6 few-shot",
+  "coverage": {
+    "gold_dreams": 1842,
+    "predicted_dreams": 1851,
+    "missing_predictions": 0,
+    "unknown_dream_ids": [
+      "emma_1993-009",
+      "emma_1993-010",
+      "emma_1993-011",
+      "emma_1993-012",
+      "emma_1993-013",
+      "emma_1993-014",
+      "emma_1993-015",
+      "emma_1993-016",
+      "emma_1993-017"
+    ]
+  },
+  "n_dreams": 1842,
+  "overall": {
+    "macro_f1": 0.322807,
+    "micro_f1": 0.360156,
+    "precision": 0.425983,
+    "recall": 0.311951,
+    "exact_match": 0.008143,
+    "hcs": 0.989738,
+    "hcs_clean_rate": 0.950054,
+    "parse_rate": 0.946732,
+    "agreement": 0.219629,
+    "presence_macro_f1": 0.747103
+  },
+  "per_category": {
+    "char": {
+      "precision": 0.424926,
+      "recall": 0.348403,
+      "f1": 0.382878,
+      "agreement": 0.236765,
+      "support": 5353,
+      "tp": 1865,
+      "fp": 2524,
+      "fn": 3488,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.688924
+    },
+    "fri": {
+      "precision": 0.128631,
+      "recall": 0.093712,
+      "f1": 0.10843,
+      "agreement": 0.057322,
+      "support": 1654,
+      "tp": 155,
+      "fp": 1050,
+      "fn": 1499,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.3844
+    },
+    "agg": {
+      "precision": 0.158487,
+      "recall": 0.109851,
+      "f1": 0.129761,
+      "agreement": 0.069382,
+      "support": 1411,
+      "tp": 155,
+      "fp": 823,
+      "fn": 1256,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.408121
+    },
+    "sex": {
+      "precision": 0.148649,
+      "recall": 0.123596,
+      "f1": 0.134969,
+      "agreement": 0.072368,
+      "support": 267,
+      "tp": 33,
+      "fp": 189,
+      "fn": 234,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.419223
+    },
+    "emot": {
+      "precision": 0.527146,
+      "recall": 0.587614,
+      "f1": 0.55574,
+      "agreement": 0.384793,
+      "support": 1421,
+      "tp": 835,
+      "fp": 749,
+      "fn": 586,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.631947
+    },
+    "mf": {
+      "precision": 0.341104,
+      "recall": 0.309922,
+      "f1": 0.324766,
+      "agreement": 0.193863,
+      "support": 897,
+      "tp": 278,
+      "fp": 537,
+      "fn": 619,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.439836
+    },
+    "mod": {
+      "precision": 0.547847,
+      "recall": 0.273161,
+      "f1": 0.364553,
+      "agreement": 0.222907,
+      "support": 2515,
+      "tp": 687,
+      "fp": 567,
+      "fn": 1828,
+      "n_dreams": 979,
+      "relaxed_f1": 0.418944
+    },
+    "obj": {
+      "precision": 0.748336,
+      "recall": 0.360232,
+      "f1": 0.486348,
+      "agreement": 0.321307,
+      "support": 4994,
+      "tp": 1799,
+      "fp": 605,
+      "fn": 3195,
+      "n_dreams": 979,
+      "relaxed_f1": 0.486348
+    },
+    "act": {
+      "precision": 0.374066,
+      "recall": 0.273664,
+      "f1": 0.316084,
+      "agreement": 0.187707,
+      "support": 4754,
+      "tp": 1301,
+      "fp": 2177,
+      "fn": 3453,
+      "n_dreams": 979,
+      "relaxed_f1": 0.553389
+    },
+    "set": {
+      "precision": 0.371901,
+      "recall": 0.387931,
+      "f1": 0.379747,
+      "agreement": 0.234375,
+      "support": 1276,
+      "tp": 495,
+      "fp": 836,
+      "fn": 781,
+      "n_dreams": 979,
+      "relaxed_f1": 0.612198
+    },
+    "succ": {
+      "precision": 0.286219,
+      "recall": 0.566434,
+      "f1": 0.380282,
+      "agreement": 0.234783,
+      "support": 143,
+      "tp": 81,
+      "fp": 202,
+      "fn": 62,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.404538
+    },
+    "gf": {
+      "precision": 0.343284,
+      "recall": 0.23,
+      "f1": 0.275449,
+      "agreement": 0.159722,
+      "support": 100,
+      "tp": 23,
+      "fp": 44,
+      "fn": 77,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.293413
+    },
+    "fail": {
+      "precision": 0.289062,
+      "recall": 0.468354,
+      "f1": 0.357488,
+      "agreement": 0.217647,
+      "support": 158,
+      "tp": 74,
+      "fp": 182,
+      "fn": 84,
+      "n_dreams": 1842,
+      "relaxed_f1": 0.363929
+    }
+  },
+  "structural": {
+    "char": {
+      "count": {
+        "precision": 0.87013,
+        "recall": 0.713432,
+        "f1": 0.784028,
+        "agreement": 0.644775,
+        "support": 5353,
+        "tp": 3819,
+        "fp": 570,
+        "fn": 1534,
+        "n_dreams": 1842
+      },
+      "gender": {
+        "precision": 0.828033,
+        "recall": 0.691249,
+        "f1": 0.753483,
+        "agreement": 0.604471,
+        "support": 5085,
+        "tp": 3515,
+        "fp": 730,
+        "fn": 1570,
+        "n_dreams": 1842
+      },
+      "identity": {
+        "precision": 0.611779,
+        "recall": 0.510718,
+        "f1": 0.556699,
+        "agreement": 0.385712,
+        "support": 5085,
+        "tp": 2597,
+        "fp": 1648,
+        "fn": 2488,
+        "n_dreams": 1842
+      },
+      "age": {
+        "precision": 0.803062,
+        "recall": 0.670403,
+        "f1": 0.730761,
+        "agreement": 0.575747,
+        "support": 5085,
+        "tp": 3409,
+        "fp": 836,
+        "fn": 1676,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.706243
+    },
+    "agg": {
+      "subclass": {
+        "precision": 0.529652,
+        "recall": 0.367116,
+        "f1": 0.433654,
+        "agreement": 0.276857,
+        "support": 1411,
+        "tp": 518,
+        "fp": 460,
+        "fn": 893,
+        "n_dreams": 1842
+      },
+      "symbol": {
+        "precision": 0.713701,
+        "recall": 0.494685,
+        "f1": 0.584345,
+        "agreement": 0.412774,
+        "support": 1411,
+        "tp": 698,
+        "fp": 280,
+        "fn": 713,
+        "n_dreams": 1842
+      },
+      "initiator": {
+        "precision": 0.385481,
+        "recall": 0.267186,
+        "f1": 0.315613,
+        "agreement": 0.187376,
+        "support": 1411,
+        "tp": 377,
+        "fp": 601,
+        "fn": 1034,
+        "n_dreams": 1842
+      },
+      "recipient": {
+        "precision": 0.437949,
+        "recall": 0.308526,
+        "f1": 0.362018,
+        "agreement": 0.221014,
+        "support": 1384,
+        "tp": 427,
+        "fp": 548,
+        "fn": 957,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.423908
+    },
+    "fri": {
+      "subclass": {
+        "precision": 0.487967,
+        "recall": 0.355502,
+        "f1": 0.411333,
+        "agreement": 0.258917,
+        "support": 1654,
+        "tp": 588,
+        "fp": 617,
+        "fn": 1066,
+        "n_dreams": 1842
+      },
+      "symbol": {
+        "precision": 0.635685,
+        "recall": 0.46312,
+        "f1": 0.535852,
+        "agreement": 0.365982,
+        "support": 1654,
+        "tp": 766,
+        "fp": 439,
+        "fn": 888,
+        "n_dreams": 1842
+      },
+      "initiator": {
+        "precision": 0.365145,
+        "recall": 0.266022,
+        "f1": 0.3078,
+        "agreement": 0.181893,
+        "support": 1654,
+        "tp": 440,
+        "fp": 765,
+        "fn": 1214,
+        "n_dreams": 1842
+      },
+      "recipient": {
+        "precision": 0.374274,
+        "recall": 0.273333,
+        "f1": 0.315937,
+        "agreement": 0.187604,
+        "support": 1650,
+        "tp": 451,
+        "fp": 754,
+        "fn": 1199,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.39273
+    },
+    "sex": {
+      "subclass": {
+        "precision": 0.513514,
+        "recall": 0.426966,
+        "f1": 0.466258,
+        "agreement": 0.304,
+        "support": 267,
+        "tp": 114,
+        "fp": 108,
+        "fn": 153,
+        "n_dreams": 1842
+      },
+      "symbol": {
+        "precision": 0.522523,
+        "recall": 0.434457,
+        "f1": 0.474438,
+        "agreement": 0.310992,
+        "support": 267,
+        "tp": 116,
+        "fp": 106,
+        "fn": 151,
+        "n_dreams": 1842
+      },
+      "initiator": {
+        "precision": 0.468468,
+        "recall": 0.389513,
+        "f1": 0.425358,
+        "agreement": 0.27013,
+        "support": 267,
+        "tp": 104,
+        "fp": 118,
+        "fn": 163,
+        "n_dreams": 1842
+      },
+      "recipient": {
+        "precision": 0.407407,
+        "recall": 0.34375,
+        "f1": 0.372881,
+        "agreement": 0.229167,
+        "support": 256,
+        "tp": 88,
+        "fp": 128,
+        "fn": 168,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.434734
+    },
+    "emot": {
+      "emotion": {
+        "precision": 0.613005,
+        "recall": 0.683322,
+        "f1": 0.646256,
+        "agreement": 0.477384,
+        "support": 1421,
+        "tp": 971,
+        "fp": 613,
+        "fn": 450,
+        "n_dreams": 1842
+      },
+      "character": {
+        "precision": 0.588384,
+        "recall": 0.655876,
+        "f1": 0.6203,
+        "agreement": 0.44959,
+        "support": 1421,
+        "tp": 932,
+        "fp": 652,
+        "fn": 489,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.633278
+    },
+    "mf": {
+      "subclass": {
+        "precision": 0.490798,
+        "recall": 0.445931,
+        "f1": 0.46729,
+        "agreement": 0.304878,
+        "support": 897,
+        "tp": 400,
+        "fp": 415,
+        "fn": 497,
+        "n_dreams": 1842
+      },
+      "character": {
+        "precision": 0.442945,
+        "recall": 0.402453,
+        "f1": 0.421729,
+        "agreement": 0.267209,
+        "support": 897,
+        "tp": 361,
+        "fp": 454,
+        "fn": 536,
+        "n_dreams": 1842
+      },
+      "macro_f1": 0.444509
+    },
+    "act": {
+      "activity": {
+        "precision": 0.646924,
+        "recall": 0.473286,
+        "f1": 0.546647,
+        "agreement": 0.376128,
+        "support": 4754,
+        "tp": 2250,
+        "fp": 1228,
+        "fn": 2504,
+        "n_dreams": 979
+      },
+      "symbol": {
+        "precision": 0.451072,
+        "recall": 0.398354,
+        "f1": 0.423077,
+        "agreement": 0.268293,
+        "support": 1215,
+        "tp": 484,
+        "fp": 589,
+        "fn": 731,
+        "n_dreams": 979
+      },
+      "actor": {
+        "precision": 0.59517,
+        "recall": 0.435423,
+        "f1": 0.502915,
+        "agreement": 0.33593,
+        "support": 4754,
+        "tp": 2070,
+        "fp": 1408,
+        "fn": 2684,
+        "n_dreams": 979
+      },
+      "recipient": {
+        "precision": 0.340168,
+        "recall": 0.300412,
+        "f1": 0.319056,
+        "agreement": 0.189808,
+        "support": 1215,
+        "tp": 365,
+        "fp": 708,
+        "fn": 850,
+        "n_dreams": 979
+      },
+      "macro_f1": 0.447924
+    },
+    "set": {
+      "location": {
+        "precision": 0.78287,
+        "recall": 0.816614,
+        "f1": 0.799386,
+        "agreement": 0.665815,
+        "support": 1276,
+        "tp": 1042,
+        "fp": 289,
+        "fn": 234,
+        "n_dreams": 979
+      },
+      "familiarity": {
+        "precision": 0.436975,
+        "recall": 0.455052,
+        "f1": 0.44583,
+        "agreement": 0.286861,
+        "support": 1257,
+        "tp": 572,
+        "fp": 737,
+        "fn": 685,
+        "n_dreams": 979
+      },
+      "macro_f1": 0.622608
+    },
+    "mod": {
+      "scale": {
+        "precision": 0.590112,
+        "recall": 0.294235,
+        "f1": 0.392677,
+        "agreement": 0.244305,
+        "support": 2515,
+        "tp": 740,
+        "fp": 514,
+        "fn": 1775,
+        "n_dreams": 979
+      },
+      "polarity": {
+        "precision": 0.689793,
+        "recall": 0.343936,
+        "f1": 0.459008,
+        "agreement": 0.297865,
+        "support": 2515,
+        "tp": 865,
+        "fp": 389,
+        "fn": 1650,
+        "n_dreams": 979
+      },
+      "macro_f1": 0.425842
+    },
+    "obj": {
+      "family": {
+        "precision": 0.819884,
+        "recall": 0.394674,
+        "f1": 0.532847,
+        "agreement": 0.363184,
+        "support": 4994,
+        "tp": 1971,
+        "fp": 433,
+        "fn": 3023,
+        "n_dreams": 979
+      },
+      "class": {
+        "precision": 0.748336,
+        "recall": 0.360232,
+        "f1": 0.486348,
+        "agreement": 0.321307,
+        "support": 4994,
+        "tp": 1799,
+        "fp": 605,
+        "fn": 3195,
+        "n_dreams": 979
+      },
+      "macro_f1": 0.509597
+    }
+  },
+  "presence": {
+    "char": {
+      "precision": 0.997736,
+      "recall": 0.993239,
+      "f1": 0.995483,
+      "agreement": 0.991006,
+      "support": 1775,
+      "tp": 1763,
+      "fp": 4,
+      "fn": 12,
+      "n_dreams": 1842
+    },
+    "fri": {
+      "precision": 0.79975,
+      "recall": 0.687097,
+      "f1": 0.739156,
+      "agreement": 0.586239,
+      "support": 930,
+      "tp": 639,
+      "fp": 160,
+      "fn": 291,
+      "n_dreams": 1842
+    },
+    "agg": {
+      "precision": 0.862776,
+      "recall": 0.69153,
+      "f1": 0.767719,
+      "agreement": 0.623007,
+      "support": 791,
+      "tp": 547,
+      "fp": 87,
+      "fn": 244,
+      "n_dreams": 1842
+    },
+    "sex": {
+      "precision": 0.795455,
+      "recall": 0.748663,
+      "f1": 0.77135,
+      "agreement": 0.627803,
+      "support": 187,
+      "tp": 140,
+      "fp": 36,
+      "fn": 47,
+      "n_dreams": 1842
+    },
+    "emot": {
+      "precision": 0.751356,
+      "recall": 0.903261,
+      "f1": 0.820336,
+      "agreement": 0.695397,
+      "support": 920,
+      "tp": 831,
+      "fp": 275,
+      "fn": 89,
+      "n_dreams": 1842
+    },
+    "mf": {
+      "precision": 0.70625,
+      "recall": 0.655072,
+      "f1": 0.679699,
+      "agreement": 0.514806,
+      "support": 690,
+      "tp": 452,
+      "fp": 188,
+      "fn": 238,
+      "n_dreams": 1842
+    },
+    "mod": {
+      "precision": 0.909231,
+      "recall": 0.722494,
+      "f1": 0.805177,
+      "agreement": 0.673888,
+      "support": 818,
+      "tp": 591,
+      "fp": 59,
+      "fn": 227,
+      "n_dreams": 979
+    },
+    "obj": {
+      "precision": 0.983015,
+      "recall": 0.975764,
+      "f1": 0.979376,
+      "agreement": 0.959585,
+      "support": 949,
+      "tp": 926,
+      "fp": 16,
+      "fn": 23,
+      "n_dreams": 979
+    },
+    "act": {
+      "precision": 0.984647,
+      "recall": 0.998962,
+      "f1": 0.991753,
+      "agreement": 0.98364,
+      "support": 963,
+      "tp": 962,
+      "fp": 15,
+      "fn": 1,
+      "n_dreams": 979
+    },
+    "set": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "agreement": 1.0,
+      "support": 979,
+      "tp": 979,
+      "fp": 0,
+      "fn": 0,
+      "n_dreams": 979
+    },
+    "succ": {
+      "precision": 0.334532,
+      "recall": 0.683824,
+      "f1": 0.449275,
+      "agreement": 0.28972,
+      "support": 136,
+      "tp": 93,
+      "fp": 185,
+      "fn": 43,
+      "n_dreams": 1842
+    },
+    "gf": {
+      "precision": 0.4,
+      "recall": 0.262626,
+      "f1": 0.317073,
+      "agreement": 0.188406,
+      "support": 99,
+      "tp": 26,
+      "fp": 39,
+      "fn": 73,
+      "n_dreams": 1842
+    },
+    "fail": {
+      "precision": 0.318367,
+      "recall": 0.52349,
+      "f1": 0.395939,
+      "agreement": 0.246835,
+      "support": 149,
+      "tp": 78,
+      "fp": 167,
+      "fn": 71,
+      "n_dreams": 1842
+    }
+  },
+  "unparsable_predictions": {
+    "act": 361,
+    "mod": 226,
+    "fri": 110,
+    "char": 106,
+    "agg": 87,
+    "sex": 24,
+    "obj": 20,
+    "set": 18,
+    "mf": 17,
+    "emot": 3,
+    "succ": 1
+  },
+  "by_collection": {
+    "Barb Sanders: baseline": {
+      "n_dreams": 249,
+      "macro_f1": 0.238202,
+      "micro_f1": 0.28917,
+      "exact_match": 0.004016
+    },
+    "Bea 1: a high school student": {
+      "n_dreams": 171,
+      "macro_f1": 0.200971,
+      "micro_f1": 0.182772,
+      "exact_match": 0.005848
+    },
+    "Ed: dreams of his late wife": {
+      "n_dreams": 143,
+      "macro_f1": 0.064875,
+      "micro_f1": 0.146604,
+      "exact_match": 0.006993
+    },
+    "Emma: 48 years of dreams": {
+      "n_dreams": 300,
+      "macro_f1": 0.254874,
+      "micro_f1": 0.319626,
+      "exact_match": 0.04
+    },
+    "Hall/VdC Norms: Female": {
+      "n_dreams": 490,
+      "macro_f1": 0.358303,
+      "micro_f1": 0.398709,
+      "exact_match": 0.0
+    },
+    "Hall/VdC Norms: Male": {
+      "n_dreams": 489,
+      "macro_f1": 0.382835,
+      "micro_f1": 0.401587,
+      "exact_match": 0.0
+    }
+  },
+  "by_scope": {
+    "13cat": {
+      "n_dreams": 979,
+      "macro_f1": 0.373108,
+      "micro_f1": 0.400075
+    },
+    "9cat": {
+      "n_dreams": 863,
+      "macro_f1": 0.209192,
+      "micro_f1": 0.248173
+    }
+  },
+  "confidence_intervals": {
+    "macro_f1": {
+      "value": 0.322807,
+      "ci_low": 0.311348,
+      "ci_high": 0.336159
+    },
+    "micro_f1": {
+      "value": 0.360156,
+      "ci_low": 0.352197,
+      "ci_high": 0.368345
+    },
+    "exact_match": {
+      "value": 0.008143,
+      "ci_low": 0.004343,
+      "ci_high": 0.011944
+    },
+    "per_category": {
+      "char": {
+        "f1": 0.382878,
+        "ci_low": 0.367717,
+        "ci_high": 0.398659,
+        "ci_width": 0.030942
+      },
+      "fri": {
+        "f1": 0.10843,
+        "ci_low": 0.091954,
+        "ci_high": 0.125647,
+        "ci_width": 0.033693
+      },
+      "agg": {
+        "f1": 0.129761,
+        "ci_low": 0.10922,
+        "ci_high": 0.150407,
+        "ci_width": 0.041186
+      },
+      "sex": {
+        "f1": 0.134969,
+        "ci_low": 0.095808,
+        "ci_high": 0.17759,
+        "ci_width": 0.081781
+      },
+      "emot": {
+        "f1": 0.55574,
+        "ci_low": 0.532502,
+        "ci_high": 0.579729,
+        "ci_width": 0.047228
+      },
+      "mf": {
+        "f1": 0.324766,
+        "ci_low": 0.295119,
+        "ci_high": 0.355656,
+        "ci_width": 0.060536
+      },
+      "mod": {
+        "f1": 0.364553,
+        "ci_low": 0.344553,
+        "ci_high": 0.38376,
+        "ci_width": 0.039207
+      },
+      "obj": {
+        "f1": 0.486348,
+        "ci_low": 0.474581,
+        "ci_high": 0.49769,
+        "ci_width": 0.023109
+      },
+      "act": {
+        "f1": 0.316084,
+        "ci_low": 0.300887,
+        "ci_high": 0.332385,
+        "ci_width": 0.031497
+      },
+      "set": {
+        "f1": 0.379747,
+        "ci_low": 0.354723,
+        "ci_high": 0.40446,
+        "ci_width": 0.049737
+      },
+      "succ": {
+        "f1": 0.380282,
+        "ci_low": 0.320542,
+        "ci_high": 0.438903,
+        "ci_width": 0.118361
+      },
+      "gf": {
+        "f1": 0.275449,
+        "ci_low": 0.192308,
+        "ci_high": 0.367816,
+        "ci_width": 0.175508
+      },
+      "fail": {
+        "f1": 0.357488,
+        "ci_low": 0.296296,
+        "ci_high": 0.419913,
+        "ci_width": 0.123617
+      }
+    }
+  },
+  "normalization_impact": {
+    "raw": {
+      "macro_f1": 0.179955,
+      "micro_f1": 0.215265,
+      "precision": 0.240406,
+      "recall": 0.194884,
+      "exact_match": 0.005429,
+      "parse_rate": 0.452572
+    },
+    "cleaned": {
+      "macro_f1": 0.322807,
+      "micro_f1": 0.360156,
+      "precision": 0.425983,
+      "recall": 0.311951,
+      "exact_match": 0.008143,
+      "parse_rate": 0.946732
+    }
+  },
+  "stage_contributions": [
+    {
+      "stage": "grezzo",
+      "description": "output di Claude senza alcuna conversione",
+      "macro_f1": 0.179955,
+      "micro_f1": 0.215265,
+      "parse_rate": 0.452572,
+      "delta_macro_f1": null
+    },
+    {
+      "stage": "riscrittura del formato",
+      "description": "spazi, separatori, riordino dei campi, prefissi: biiettiva, non aggiunge informazione",
+      "macro_f1": 0.28464,
+      "micro_f1": 0.311273,
+      "parse_rate": 0.763056,
+      "delta_macro_f1": 0.104685,
+      "share_of_gain": 0.7328
+    },
+    {
+      "stage": "+ D spuria",
+      "description": "scarta la D costante nel campo centrale, verificata indipendente dai partecipanti",
+      "macro_f1": 0.285418,
+      "micro_f1": 0.311892,
+      "parse_rate": 0.766864,
+      "delta_macro_f1": 0.000778,
+      "share_of_gain": 0.0054
+    },
+    {
+      "stage": "+ riparazioni",
+      "description": "omoglifi cirillici e troncamento a 4 caratteri quando i primi 4 sono validi",
+      "macro_f1": 0.287744,
+      "micro_f1": 0.315435,
+      "parse_rate": 0.777151,
+      "delta_macro_f1": 0.002326,
+      "share_of_gain": 0.0163
+    },
+    {
+      "stage": "+ ricomposizione",
+      "description": "unisce voci adiacenti quando la grammatica ammette una sola lettura",
+      "macro_f1": 0.322807,
+      "micro_f1": 0.360156,
+      "parse_rate": 0.946732,
+      "delta_macro_f1": 0.035063,
+      "share_of_gain": 0.2454
+    }
+  ],
+  "excluded_dreams": [
+    "b-baseline_1170",
+    "norms-m_0462",
+    "norms-m_0469"
+  ]
+}

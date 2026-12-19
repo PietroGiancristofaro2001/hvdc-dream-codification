@@ -1,0 +1,42 @@
+[
+  {
+    "epoca": 1,
+    "perdita": 0.16089725876231356,
+    "macro_f1_dev": null,
+    "micro_f1_dev": null,
+    "f1_per_categoria": null,
+    "non_parsati": null,
+    "norma_grad_max": 4.7652082443237305,
+    "minuti_train": 56.3,
+    "minuti": 56.3,
+    "scheda": "NVIDIA A40",
+    "seme": 2000
+  },
+  {
+    "epoca": 2,
+    "perdita": 0.033557191378882925,
+    "macro_f1_dev": 0.411004176069499,
+    "micro_f1_dev": 0.525688559322034,
+    "f1_per_categoria": {
+      "char": 0.5082266910420474,
+      "fri": 0.2157303370786517,
+      "agg": 0.12133072407045009,
+      "sex": 0.22471910112359547,
+      "emot": 0.656319290465632,
+      "mf": 0.3835616438356164,
+      "mod": 0.6006984866123398,
+      "obj": 0.7249647390691115,
+      "act": 0.53954802259887,
+      "set": 0.5940594059405939,
+      "succ": 0.4324324324324324,
+      "gf": 0.0,
+      "fail": 0.34146341463414637
+    },
+    "non_parsati": 2,
+    "norma_grad_max": 0.3993183672428131,
+    "minuti_train": 56.2,
+    "minuti": 62.2,
+    "scheda": "NVIDIA A40",
+    "seme": 2000
+  }
+]

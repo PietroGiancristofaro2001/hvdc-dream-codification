@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "hvdc-dream-codification: automated Hall & Van de Castle coding of dream reports with fine-tuned small language models"
+type: software
+authors:
+  - family-names: Giancristofaro
+    given-names: Pietro
+    affiliation: Politecnico di Torino
+repository-code: "https://github.com/PietroGiancristofaro2001/hvdc-dream-codification"
+url: "https://oniria-1ph.pages.dev"
+license: Apache-2.0
+version: 1.0.0
+date-released: "2026-12-19"
+keywords:
+  - dream content analysis
+  - Hall and Van de Castle
+  - DreamBank
+  - small language models
+  - fine-tuning
+  - LoRA
+  - self-training
+  - explainability

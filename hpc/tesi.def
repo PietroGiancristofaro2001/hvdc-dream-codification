@@ -1,0 +1,32 @@
+# L'ambiente dei run, congelato: Python 3.13.5 e le librerie di
+# requirements-lock.txt, le stesse del venv di Legion con cui sono girate le
+# Sessioni 12 e 13. Il codice non sta nell'immagine: si monta il repository,
+# cosi' l'immagine dice con cosa si e' girato e git dice cosa.
+#
+#   sbatch hpc/container.sbatch            # costruisce $HOME/tesi.sif
+#   apptainer exec --nv $HOME/tesi.sif python -m hvdc.finetune.run ...
+#
+# CUDA arriva con le ruote di torch, come nel venv: serve solo il driver del
+# nodo, che `--nv` porta dentro.
+
+Bootstrap: docker
+From: python:3.13.5-slim-bookworm
+
+%files
+    requirements-lock.txt /opt/tesi/requirements-lock.txt
+
+%post
+    # il compilatore C++ per torch.compile: nel venv lo da' `module load gcc`
+    apt-get update && apt-get install -y --no-install-recommends build-essential \
+        && rm -rf /var/lib/apt/lists/*
+    pip install --no-cache-dir --upgrade pip
+    pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cu128 \
+        -r /opt/tesi/requirements-lock.txt
+
+%environment
+    export TOKENIZERS_PARALLELISM=false
+    export PYTHONUNBUFFERED=1
+
+%labels
+    Progetto tesi HVdC
+    Ambiente requirements-lock.txt

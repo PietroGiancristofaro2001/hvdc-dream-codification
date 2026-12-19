@@ -1,0 +1,3298 @@
+[
+  {
+    "dream_id": "norms-m_0251",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [
+        "M1",
+        "D"
+      ],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "AV",
+        "MS"
+      ],
+      "act": [
+        "DC",
+        "DS"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "AP",
+      "D",
+      "M1",
+      "D",
+      "T",
+      "AV",
+      "MS",
+      "DC",
+      "DS",
+      "IF",
+      "D"
+    ],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "norms-m_0252",
+    "codes": {
+      "char": [
+        "2MKA",
+        "1FUA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [
+        "I+"
+      ],
+      "obj": [
+        "AR",
+        "HH",
+        "AD"
+      ],
+      "act": [
+        "DV>",
+        "2MKA",
+        "DM"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2MKA",
+      "1FUA",
+      "I+",
+      "AR",
+      "HH",
+      "AD",
+      "DV>",
+      "2MKA",
+      "DM",
+      "IF"
+    ],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0253",
+    "codes": {
+      "char": [
+        "1MSA",
+        "1MSA",
+        "2FKA"
+      ],
+      "agg": [
+        "1MSA",
+        "A7>",
+        "1MSA"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": [
+        "AE",
+        "CM",
+        "IW",
+        "AD"
+      ],
+      "act": [
+        "DS",
+        "DM",
+        "DV>",
+        "1MSA",
+        "DM",
+        "DS",
+        "2FKA",
+        "DC"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MSA",
+      "1MSA",
+      "2FKA",
+      "1MSA",
+      "A7>",
+      "1MSA",
+      "AE",
+      "CM",
+      "IW",
+      "AD",
+      "DS",
+      "DM",
+      "DV>",
+      "1MSA",
+      "DM",
+      "DS",
+      "2FKA",
+      "DC",
+      "IQ"
+    ],
+    "n_codes": 19
+  },
+  {
+    "dream_id": "norms-m_0254",
+    "codes": {
+      "char": [
+        "2JUA",
+        "2JYA",
+        "1MRA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M4",
+        "Q"
+      ],
+      "mod": [],
+      "obj": [
+        "AR",
+        "AD",
+        "MO",
+        "HH"
+      ],
+      "act": [
+        "DP",
+        "DV>",
+        "1MRA",
+        "2JYA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2JUA",
+      "2JYA",
+      "1MRA",
+      "M4",
+      "Q",
+      "AR",
+      "AD",
+      "MO",
+      "HH",
+      "DP",
+      "DV>",
+      "1MRA",
+      "2JYA",
+      "V>",
+      "D",
+      "IF",
+      "D"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0255",
+    "codes": {
+      "char": [
+        "1FMA",
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [],
+      "mod": [],
+      "obj": [
+        "TR",
+        "RG"
+      ],
+      "act": [
+        "1FMA",
+        "V>",
+        "D",
+        "1FKA",
+        "DV>",
+        "1FMA"
+      ],
+      "set": [
+        "OQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FMA",
+      "1FKA",
+      "AP",
+      "D",
+      "TR",
+      "RG",
+      "1FMA",
+      "V>",
+      "D",
+      "1FKA",
+      "DV>",
+      "1FMA",
+      "OQ"
+    ],
+    "n_codes": 13
+  },
+  {
+    "dream_id": "norms-m_0256",
+    "codes": {
+      "char": [
+        "1MSA"
+      ],
+      "agg": [
+        "QA7>D"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "HA",
+        "D"
+      ],
+      "mf": [
+        "M4",
+        "D"
+      ],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "TR"
+      ],
+      "act": [
+        "DM",
+        "1MSA",
+        "P>",
+        "D",
+        "DV>",
+        "1MSA"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MSA",
+      "QA7>D",
+      "HA",
+      "D",
+      "M4",
+      "D",
+      "N",
+      "TR",
+      "DM",
+      "1MSA",
+      "P>",
+      "D",
+      "DV>",
+      "1MSA",
+      "OF"
+    ],
+    "n_codes": 15
+  },
+  {
+    "dream_id": "norms-m_0257",
+    "codes": {
+      "char": [
+        "1ANI"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "I+",
+        "N",
+        "T"
+      ],
+      "obj": [
+        "MS"
+      ],
+      "act": [
+        "DP",
+        "DS",
+        "DC"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1ANI",
+      "AP",
+      "D",
+      "I+",
+      "N",
+      "T",
+      "MS",
+      "DP",
+      "DS",
+      "DC",
+      "IQ",
+      "D"
+    ],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0258",
+    "codes": {
+      "char": [
+        "1MKA",
+        "1MFA",
+        "1FFA",
+        "2JXA",
+        "2JKA"
+      ],
+      "agg": [
+        "1MFA",
+        "A2*",
+        "1MFA",
+        "A5>",
+        "Q"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AN",
+        "1MFA"
+      ],
+      "mf": [],
+      "mod": [
+        "E+",
+        "E-"
+      ],
+      "obj": [
+        "AR",
+        "CM",
+        "TR",
+        "AD",
+        "HH"
+      ],
+      "act": [
+        "D+1MKA",
+        "M",
+        "D+1MKA+1MFA+2JKA",
+        "M",
+        "D+1MKA",
+        "P",
+        "D+1MKA",
+        "V>",
+        "2JKA",
+        "1MFA",
+        "M",
+        "D+1MKA",
+        "V>",
+        "1MFA"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D+1MKA"
+      ]
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "1MFA",
+      "1FFA",
+      "2JXA",
+      "2JKA",
+      "1MFA",
+      "A2*",
+      "1MFA",
+      "A5>",
+      "Q",
+      "AN",
+      "1MFA",
+      "E+",
+      "E-",
+      "AR",
+      "CM",
+      "TR",
+      "AD",
+      "HH",
+      "D+1MKA",
+      "M",
+      "D+1MKA+1MFA+2JKA",
+      "M",
+      "D+1MKA",
+      "P",
+      "D+1MKA",
+      "V>",
+      "2JKA",
+      "1MFA",
+      "M",
+      "D+1MKA",
+      "V>",
+      "1MFA",
+      "IF",
+      "D+1MKA"
+    ],
+    "n_codes": 35
+  },
+  {
+    "dream_id": "norms-m_0259",
+    "codes": {
+      "char": [
+        "2JUA"
+      ],
+      "agg": [],
+      "fri": [
+        "2JUA",
+        "F2>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "HA",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T",
+        "S+",
+        "V+",
+        "V-"
+      ],
+      "obj": [
+        "TR",
+        "MO",
+        "CL",
+        "AV"
+      ],
+      "act": [
+        "DP",
+        "DM",
+        "DS"
+      ],
+      "set": [
+        "OG",
+        "IF"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2JUA",
+      "2JUA",
+      "F2>",
+      "D",
+      "HA",
+      "D",
+      "T",
+      "S+",
+      "V+",
+      "V-",
+      "TR",
+      "MO",
+      "CL",
+      "AV",
+      "DP",
+      "DM",
+      "DS",
+      "OG",
+      "IF",
+      "D"
+    ],
+    "n_codes": 20
+  },
+  {
+    "dream_id": "norms-m_0260",
+    "codes": {
+      "char": [
+        "1FOA",
+        "2JUA"
+      ],
+      "agg": [],
+      "fri": [
+        "1FOA",
+        "F2>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "E+",
+        "A-",
+        "T"
+      ],
+      "obj": [
+        "AV"
+      ],
+      "act": [
+        "DM",
+        "DA",
+        "DC",
+        "2JUA",
+        "V"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FOA",
+      "2JUA",
+      "1FOA",
+      "F2>",
+      "D",
+      "AP",
+      "D",
+      "E+",
+      "A-",
+      "T",
+      "AV",
+      "DM",
+      "DA",
+      "DC",
+      "2JUA",
+      "V",
+      "IF"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0261",
+    "codes": {
+      "char": [
+        "2FSA"
+      ],
+      "agg": [],
+      "fri": [
+        "2FSA",
+        "F6>",
+        "D"
+      ],
+      "sex": [
+        "DS5>",
+        "1FSA",
+        "DS5>",
+        "1FSA"
+      ],
+      "emot": [
+        "HA",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T+",
+        "I+",
+        "E+"
+      ],
+      "obj": [
+        "AR",
+        "CL",
+        "NA",
+        "HH"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "D+2FSA",
+        "V"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2FSA",
+      "2FSA",
+      "F6>",
+      "D",
+      "DS5>",
+      "1FSA",
+      "DS5>",
+      "1FSA",
+      "HA",
+      "D",
+      "T+",
+      "I+",
+      "E+",
+      "AR",
+      "CL",
+      "NA",
+      "HH",
+      "DM",
+      "DS",
+      "D+2FSA",
+      "V",
+      "OF"
+    ],
+    "n_codes": 22
+  },
+  {
+    "dream_id": "norms-m_0262",
+    "codes": {
+      "char": [
+        "2JCC",
+        "1ANI",
+        "2ANI"
+      ],
+      "agg": [
+        "1ANI",
+        "A7>",
+        "2JCC",
+        "DA8>",
+        "1ANI",
+        "DA8>",
+        "2ANI"
+      ],
+      "fri": [
+        "2JCC",
+        "F2>",
+        "D",
+        "DF3>",
+        "2JCC"
+      ],
+      "sex": [],
+      "emot": [
+        "HA",
+        "D"
+      ],
+      "mf": [
+        "M3",
+        "2JCC"
+      ],
+      "mod": [
+        "S-",
+        "S+",
+        "C+"
+      ],
+      "obj": [
+        "TR",
+        "IW",
+        "NA"
+      ],
+      "act": [
+        "DM",
+        "D+2JCC",
+        "S",
+        "D+2JCC",
+        "E",
+        "DS",
+        "DP"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2JCC",
+      "1ANI",
+      "2ANI",
+      "1ANI",
+      "A7>",
+      "2JCC",
+      "DA8>",
+      "1ANI",
+      "DA8>",
+      "2ANI",
+      "2JCC",
+      "F2>",
+      "D",
+      "DF3>",
+      "2JCC",
+      "HA",
+      "D",
+      "M3",
+      "2JCC",
+      "S-",
+      "S+",
+      "C+",
+      "TR",
+      "IW",
+      "NA",
+      "DM",
+      "D+2JCC",
+      "S",
+      "D+2JCC",
+      "E",
+      "DS",
+      "DP",
+      "OF",
+      "D"
+    ],
+    "n_codes": 34
+  },
+  {
+    "dream_id": "norms-m_0263",
+    "codes": {
+      "char": [
+        "1FSA",
+        "2JSA"
+      ],
+      "agg": [],
+      "fri": [
+        "1FSA",
+        "F4>",
+        "D",
+        "2JSA",
+        "F4>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D",
+        "HA",
+        "D",
+        "AP",
+        "D"
+      ],
+      "mf": [
+        "M5",
+        "D",
+        "M4",
+        "D"
+      ],
+      "mod": [
+        "N",
+        "A+"
+      ],
+      "obj": [
+        "TR",
+        "ST",
+        "BE"
+      ],
+      "act": [
+        "DM",
+        "1FSA",
+        "M>",
+        "D",
+        "2JSA",
+        "M>",
+        "D",
+        "DP",
+        "DM"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "2JSA",
+      "1FSA",
+      "F4>",
+      "D",
+      "2JSA",
+      "F4>",
+      "D",
+      "AP",
+      "D",
+      "HA",
+      "D",
+      "AP",
+      "D",
+      "M5",
+      "D",
+      "M4",
+      "D",
+      "N",
+      "A+",
+      "TR",
+      "ST",
+      "BE",
+      "DM",
+      "1FSA",
+      "M>",
+      "D",
+      "2JSA",
+      "M>",
+      "D",
+      "DP",
+      "DM",
+      "OF",
+      "D"
+    ],
+    "n_codes": 34
+  },
+  {
+    "dream_id": "norms-m_0264",
+    "codes": {
+      "char": [
+        "1FSA",
+        "2JUA"
+      ],
+      "agg": [],
+      "fri": [
+        "1FSA",
+        "F6>",
+        "D",
+        "DF7>",
+        "1FSA"
+      ],
+      "sex": [
+        "D+1FSA",
+        "S5="
+      ],
+      "emot": [
+        "HA",
+        "D+1FSA"
+      ],
+      "mf": [],
+      "mod": [
+        "S+",
+        "E+",
+        "A+"
+      ],
+      "obj": [
+        "TR",
+        "CL",
+        "AR",
+        "AE"
+      ],
+      "act": [
+        "DM",
+        "D+1FSA",
+        "M",
+        "D+1FSA",
+        "P"
+      ],
+      "set": [
+        "OF",
+        "IU",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "2JUA",
+      "1FSA",
+      "F6>",
+      "D",
+      "DF7>",
+      "1FSA",
+      "D+1FSA",
+      "S5=",
+      "HA",
+      "D+1FSA",
+      "S+",
+      "E+",
+      "A+",
+      "TR",
+      "CL",
+      "AR",
+      "AE",
+      "DM",
+      "D+1FSA",
+      "M",
+      "D+1FSA",
+      "P",
+      "OF",
+      "IU",
+      "IF"
+    ],
+    "n_codes": 26
+  },
+  {
+    "dream_id": "norms-m_0265",
+    "codes": {
+      "char": [
+        "2JUA",
+        "1FSA"
+      ],
+      "agg": [
+        "2JUA",
+        "A2>",
+        "D"
+      ],
+      "fri": [
+        "1FSA",
+        "F2>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [
+        "M1",
+        "D"
+      ],
+      "mod": [
+        "E+",
+        "T",
+        "N"
+      ],
+      "obj": [
+        "ST",
+        "AD",
+        "AR",
+        "CL"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "DA",
+        "1FSA",
+        "P>",
+        "D",
+        "2JUA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "OQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "2JUA",
+      "1FSA",
+      "2JUA",
+      "A2>",
+      "D",
+      "1FSA",
+      "F2>",
+      "D",
+      "AP",
+      "D",
+      "M1",
+      "D",
+      "E+",
+      "T",
+      "N",
+      "ST",
+      "AD",
+      "AR",
+      "CL",
+      "DM",
+      "DS",
+      "DA",
+      "1FSA",
+      "P>",
+      "D",
+      "2JUA",
+      "V>",
+      "D",
+      "OQ",
+      "D"
+    ],
+    "n_codes": 30
+  },
+  {
+    "dream_id": "norms-m_0266",
+    "codes": {
+      "char": [
+        "1FRA",
+        "1MRA",
+        "1FRA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T",
+        "A+"
+      ],
+      "obj": [
+        "NA",
+        "ST",
+        "AR",
+        "RG"
+      ],
+      "act": [
+        "DM",
+        "DS"
+      ],
+      "set": [
+        "OG",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FRA",
+      "1MRA",
+      "1FRA",
+      "CO",
+      "D",
+      "T",
+      "A+",
+      "NA",
+      "ST",
+      "AR",
+      "RG",
+      "DM",
+      "DS",
+      "OG",
+      "IF"
+    ],
+    "n_codes": 15
+  },
+  {
+    "dream_id": "norms-m_0267",
+    "codes": {
+      "char": [
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M1",
+        "D"
+      ],
+      "mod": [],
+      "obj": [],
+      "act": [
+        "DM",
+        "DS",
+        "DC"
+      ],
+      "set": [
+        "NS"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "M1",
+      "D",
+      "DM",
+      "DS",
+      "DC",
+      "NS",
+      "D"
+    ],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0268",
+    "codes": {
+      "char": [
+        "1MKA"
+      ],
+      "agg": [
+        "DA3>",
+        "1MKA",
+        "DA2>",
+        "1MKA"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AN",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "AV",
+        "CM"
+      ],
+      "act": [
+        "1MKA",
+        "M>",
+        "D",
+        "DV>",
+        "1MKA",
+        "1MKA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "DA3>",
+      "1MKA",
+      "DA2>",
+      "1MKA",
+      "AN",
+      "D",
+      "T",
+      "AV",
+      "CM",
+      "1MKA",
+      "M>",
+      "D",
+      "DV>",
+      "1MKA",
+      "1MKA",
+      "V>",
+      "D",
+      "IF"
+    ],
+    "n_codes": 19
+  },
+  {
+    "dream_id": "norms-m_0269",
+    "codes": {
+      "char": [
+        "1MKA",
+        "2ANI"
+      ],
+      "agg": [
+        "2ANI",
+        "A6>",
+        "D+1MKA"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [
+        "C+"
+      ],
+      "obj": [
+        "AR",
+        "AD",
+        "CL"
+      ],
+      "act": [
+        "D+1MKA",
+        "M",
+        "DS"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D+1MKA"
+      ]
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "2ANI",
+      "2ANI",
+      "A6>",
+      "D+1MKA",
+      "C+",
+      "AR",
+      "AD",
+      "CL",
+      "D+1MKA",
+      "M",
+      "DS",
+      "IF",
+      "D+1MKA"
+    ],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0270",
+    "codes": {
+      "char": [
+        "1MKA",
+        "1IUA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [
+        "M4",
+        "1MKA"
+      ],
+      "mod": [],
+      "obj": [
+        "CM",
+        "ST",
+        "AV",
+        "AE",
+        "AD"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "DC"
+      ],
+      "set": [
+        "OQ",
+        "IQ"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "1IUA",
+      "AP",
+      "D",
+      "M4",
+      "1MKA",
+      "CM",
+      "ST",
+      "AV",
+      "AE",
+      "AD",
+      "DM",
+      "DS",
+      "DC",
+      "OQ",
+      "IQ",
+      "D"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0271",
+    "codes": {
+      "char": [
+        "1FTA",
+        "1MSA",
+        "1MSC",
+        "1MSC",
+        "2MOA"
+      ],
+      "agg": [
+        "1MSA",
+        "A6>",
+        "D+1FTA",
+        "1MSA",
+        "A6>",
+        "1MSC",
+        "DA2>",
+        "1MSA"
+      ],
+      "fri": [
+        "1MSC",
+        "F4>",
+        "D+1FTA"
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D+1FTA"
+      ],
+      "mf": [],
+      "mod": [
+        "C+",
+        "A-"
+      ],
+      "obj": [
+        "ST",
+        "AR",
+        "AD",
+        "TR"
+      ],
+      "act": [
+        "D+1FTA",
+        "M",
+        "DV>",
+        "2MOA",
+        "DS",
+        "DP"
+      ],
+      "set": [
+        "OG",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FTA",
+      "1MSA",
+      "1MSC",
+      "1MSC",
+      "2MOA",
+      "1MSA",
+      "A6>",
+      "D+1FTA",
+      "1MSA",
+      "A6>",
+      "1MSC",
+      "DA2>",
+      "1MSA",
+      "1MSC",
+      "F4>",
+      "D+1FTA",
+      "AP",
+      "D+1FTA",
+      "C+",
+      "A-",
+      "ST",
+      "AR",
+      "AD",
+      "TR",
+      "D+1FTA",
+      "M",
+      "DV>",
+      "2MOA",
+      "DS",
+      "DP",
+      "OG",
+      "IF"
+    ],
+    "n_codes": 32
+  },
+  {
+    "dream_id": "norms-m_0272",
+    "codes": {
+      "char": [
+        "1FKA",
+        "1MKA",
+        "1MKA"
+      ],
+      "agg": [
+        "1MKA",
+        "A3>",
+        "D"
+      ],
+      "fri": [
+        "DF3>",
+        "1FKA",
+        "1FKA",
+        "F2>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D",
+        "SD",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "AV",
+        "IR",
+        "IW"
+      ],
+      "act": [
+        "DP",
+        "1FKA",
+        "M>",
+        "D",
+        "DV>",
+        "1FKA",
+        "1FKA",
+        "V>",
+        "D",
+        "1MKA",
+        "M>",
+        "D",
+        "DV>",
+        "1MKA",
+        "1MKA",
+        "V>",
+        "D",
+        "DM"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "1MKA",
+      "1MKA",
+      "1MKA",
+      "A3>",
+      "D",
+      "DF3>",
+      "1FKA",
+      "1FKA",
+      "F2>",
+      "D",
+      "CO",
+      "D",
+      "SD",
+      "D",
+      "N",
+      "AV",
+      "IR",
+      "IW",
+      "DP",
+      "1FKA",
+      "M>",
+      "D",
+      "DV>",
+      "1FKA",
+      "1FKA",
+      "V>",
+      "D",
+      "1MKA",
+      "M>",
+      "D",
+      "DV>",
+      "1MKA",
+      "1MKA",
+      "V>",
+      "D",
+      "DM",
+      "IF",
+      "D"
+    ],
+    "n_codes": 39
+  },
+  {
+    "dream_id": "norms-m_0273",
+    "codes": {
+      "char": [
+        "2JKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D",
+        "SD",
+        "D"
+      ],
+      "mf": [
+        "M3",
+        "D"
+      ],
+      "mod": [
+        "C-",
+        "T",
+        "N"
+      ],
+      "obj": [
+        "TR",
+        "ST",
+        "AV",
+        "NA",
+        "FO"
+      ],
+      "act": [
+        "DM",
+        "DS"
+      ],
+      "set": [
+        "OF",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2JKA",
+      "CO",
+      "D",
+      "SD",
+      "D",
+      "M3",
+      "D",
+      "C-",
+      "T",
+      "N",
+      "TR",
+      "ST",
+      "AV",
+      "NA",
+      "FO",
+      "DM",
+      "DS",
+      "OF",
+      "IF"
+    ],
+    "n_codes": 19
+  },
+  {
+    "dream_id": "norms-m_0274",
+    "codes": {
+      "char": [
+        "1MKA",
+        "2MOA",
+        "1MOA"
+      ],
+      "agg": [],
+      "fri": [
+        "1MKA",
+        "F4>",
+        "2MOA"
+      ],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D",
+        "SD",
+        "1MKA"
+      ],
+      "mf": [],
+      "mod": [
+        "C+",
+        "C-",
+        "T"
+      ],
+      "obj": [
+        "TR",
+        "AR",
+        "CL",
+        "NA"
+      ],
+      "act": [
+        "DS",
+        "DM",
+        "1MKA",
+        "M>",
+        "D",
+        "2MOA",
+        "M",
+        "DV>",
+        "2MOA",
+        "1MKA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "IF",
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "2MOA",
+      "1MOA",
+      "1MKA",
+      "F4>",
+      "2MOA",
+      "CO",
+      "D",
+      "SD",
+      "1MKA",
+      "C+",
+      "C-",
+      "T",
+      "TR",
+      "AR",
+      "CL",
+      "NA",
+      "DS",
+      "DM",
+      "1MKA",
+      "M>",
+      "D",
+      "2MOA",
+      "M",
+      "DV>",
+      "2MOA",
+      "1MKA",
+      "V>",
+      "D",
+      "IF",
+      "OF"
+    ],
+    "n_codes": 31
+  },
+  {
+    "dream_id": "norms-m_0275",
+    "codes": {
+      "char": [
+        "1MXA",
+        "1FUA",
+        "2JUA",
+        "1MKA",
+        "1FKA"
+      ],
+      "agg": [
+        "1MKA",
+        "A3>",
+        "D"
+      ],
+      "fri": [
+        "DV>",
+        "1FUA+2JUA",
+        "DV>",
+        "1MXA"
+      ],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M3",
+        "2JUA"
+      ],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "AV",
+        "FO",
+        "TR"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "DV>",
+        "1FUA",
+        "1MKA",
+        "P>",
+        "D",
+        "DV>",
+        "1MKA"
+      ],
+      "set": [
+        "IF",
+        "OG"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1MXA",
+      "1FUA",
+      "2JUA",
+      "1MKA",
+      "1FKA",
+      "1MKA",
+      "A3>",
+      "D",
+      "DV>",
+      "1FUA+2JUA",
+      "DV>",
+      "1MXA",
+      "M3",
+      "2JUA",
+      "T",
+      "AV",
+      "FO",
+      "TR",
+      "DM",
+      "DS",
+      "DV>",
+      "1FUA",
+      "1MKA",
+      "P>",
+      "D",
+      "DV>",
+      "1MKA",
+      "IF",
+      "OG",
+      "D",
+      "D"
+    ],
+    "n_codes": 31
+  },
+  {
+    "dream_id": "norms-m_0276",
+    "codes": {
+      "char": [
+        "1FKA",
+        "2JKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "2JKA",
+        "HA",
+        "D+1FKA+2JKA"
+      ],
+      "mf": [],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "IR",
+        "NA"
+      ],
+      "act": [
+        "D+1FKA",
+        "M",
+        "D+1FKA",
+        "S>",
+        "2JKA",
+        "D+1FKA+2JKA",
+        "E"
+      ],
+      "set": [
+        "OQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "2JKA",
+      "AP",
+      "2JKA",
+      "HA",
+      "D+1FKA+2JKA",
+      "T",
+      "IR",
+      "NA",
+      "D+1FKA",
+      "M",
+      "D+1FKA",
+      "S>",
+      "2JKA",
+      "D+1FKA+2JKA",
+      "E",
+      "OQ"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0277",
+    "codes": {
+      "char": [
+        "1MKA",
+        "1MUA"
+      ],
+      "agg": [
+        "1MKA",
+        "A3>",
+        "D"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AN",
+        "D"
+      ],
+      "mf": [],
+      "mod": [],
+      "obj": [
+        "AR",
+        "HH"
+      ],
+      "act": [
+        "1MKA+1MUA",
+        "M>",
+        "D",
+        "1MKA",
+        "P",
+        "DA"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "1MUA",
+      "1MKA",
+      "A3>",
+      "D",
+      "AN",
+      "D",
+      "AR",
+      "HH",
+      "1MKA+1MUA",
+      "M>",
+      "D",
+      "1MKA",
+      "P",
+      "DA",
+      "IF"
+    ],
+    "n_codes": 16
+  },
+  {
+    "dream_id": "norms-m_0278",
+    "codes": {
+      "char": [
+        "1FSA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [
+        "DS2>",
+        "1FSA",
+        "D+1FSA",
+        "S5="
+      ],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": [
+        "CL",
+        "BT"
+      ],
+      "act": [
+        "DV>",
+        "1FSA",
+        "1FSA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "DS2>",
+      "1FSA",
+      "D+1FSA",
+      "S5=",
+      "CL",
+      "BT",
+      "DV>",
+      "1FSA",
+      "1FSA",
+      "V>",
+      "D",
+      "IQ",
+      "D"
+    ],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0279",
+    "codes": {
+      "char": [
+        "1FMA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [
+        "D+1FMA",
+        "S5="
+      ],
+      "emot": [
+        "AP",
+        "D",
+        "AN",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [],
+      "act": [
+        "DV>",
+        "1FMA",
+        "DC"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FMA",
+      "D+1FMA",
+      "S5=",
+      "AP",
+      "D",
+      "AN",
+      "D",
+      "N",
+      "DV>",
+      "1FMA",
+      "DC",
+      "IQ"
+    ],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0280",
+    "codes": {
+      "char": [
+        "1ANI"
+      ],
+      "agg": [],
+      "fri": [
+        "1ANI",
+        "F2>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "C-",
+        "S+",
+        "V+"
+      ],
+      "obj": [
+        "TR",
+        "CL",
+        "NA"
+      ],
+      "act": [
+        "DP",
+        "DS",
+        "1ANI",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1ANI",
+      "1ANI",
+      "F2>",
+      "D",
+      "AP",
+      "D",
+      "C-",
+      "S+",
+      "V+",
+      "TR",
+      "CL",
+      "NA",
+      "DP",
+      "DS",
+      "1ANI",
+      "V>",
+      "D",
+      "OF",
+      "D"
+    ],
+    "n_codes": 19
+  },
+  {
+    "dream_id": "norms-m_0281",
+    "codes": {
+      "char": [
+        "2ANI",
+        "1MKA",
+        "1FWA",
+        "1ANI",
+        "2ANI"
+      ],
+      "agg": [
+        "2ANI",
+        "A7>",
+        "D"
+      ],
+      "fri": [
+        "1MKA+1FWA",
+        "S3="
+      ],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D",
+        "HA",
+        "D",
+        "SD",
+        "D"
+      ],
+      "mf": [
+        "M3",
+        "D"
+      ],
+      "mod": [
+        "T-",
+        "C+",
+        "S+",
+        "E+"
+      ],
+      "obj": [
+        "TR",
+        "NA",
+        "AD"
+      ],
+      "act": [
+        "DS",
+        "DM",
+        "DL"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2ANI",
+      "1MKA",
+      "1FWA",
+      "1ANI",
+      "2ANI",
+      "2ANI",
+      "A7>",
+      "D",
+      "1MKA+1FWA",
+      "S3=",
+      "AP",
+      "D",
+      "HA",
+      "D",
+      "SD",
+      "D",
+      "M3",
+      "D",
+      "T-",
+      "C+",
+      "S+",
+      "E+",
+      "TR",
+      "NA",
+      "AD",
+      "DS",
+      "DM",
+      "DL",
+      "OF",
+      "D"
+    ],
+    "n_codes": 30
+  },
+  {
+    "dream_id": "norms-m_0282",
+    "codes": {
+      "char": [
+        "2MSA",
+        "1MOA"
+      ],
+      "agg": [
+        "2MSA",
+        "A6>",
+        "D",
+        "DA7>",
+        "2MSA",
+        "DA6>",
+        "2MSA"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "AE",
+        "IW",
+        "RG"
+      ],
+      "act": [
+        "2MSA",
+        "M>",
+        "D",
+        "DM",
+        "DP",
+        "DV>",
+        "2MSA+1MOA"
+      ],
+      "set": [
+        "OQ"
+      ],
+      "succ": [
+        "D"
+      ],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "2MSA",
+      "1MOA",
+      "2MSA",
+      "A6>",
+      "D",
+      "DA7>",
+      "2MSA",
+      "DA6>",
+      "2MSA",
+      "N",
+      "AE",
+      "IW",
+      "RG",
+      "2MSA",
+      "M>",
+      "D",
+      "DM",
+      "DP",
+      "DV>",
+      "2MSA+1MOA",
+      "OQ",
+      "D"
+    ],
+    "n_codes": 22
+  },
+  {
+    "dream_id": "norms-m_0283",
+    "codes": {
+      "char": [
+        "1FKA",
+        "1MKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "V+"
+      ],
+      "obj": [
+        "TR",
+        "ST",
+        "AV",
+        "AR"
+      ],
+      "act": [
+        "DS",
+        "DM",
+        "DV>",
+        "1MKA",
+        "1MKA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "OQ",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "1MKA",
+      "CO",
+      "D",
+      "V+",
+      "TR",
+      "ST",
+      "AV",
+      "AR",
+      "DS",
+      "DM",
+      "DV>",
+      "1MKA",
+      "1MKA",
+      "V>",
+      "D",
+      "OQ",
+      "IF"
+    ],
+    "n_codes": 18
+  },
+  {
+    "dream_id": "norms-m_0284",
+    "codes": {
+      "char": [
+        "1FSA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [
+        "1FSA",
+        "S5>",
+        "D",
+        "DS5>",
+        "1FSA"
+      ],
+      "emot": [],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "CL",
+        "NA"
+      ],
+      "act": [
+        "D+1FSA",
+        "P"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "1FSA",
+      "S5>",
+      "D",
+      "DS5>",
+      "1FSA",
+      "N",
+      "CL",
+      "NA",
+      "D+1FSA",
+      "P",
+      "OF"
+    ],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0285",
+    "codes": {
+      "char": [
+        "1FSA"
+      ],
+      "agg": [
+        "1FSA",
+        "A4>",
+        "D"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "mod": [
+        "E+"
+      ],
+      "obj": [
+        "TR",
+        "IW",
+        "AR",
+        "NA",
+        "MS"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "DP",
+        "DV>",
+        "1FSA",
+        "1FSA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "OF",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "1FSA",
+      "A4>",
+      "D",
+      "E+",
+      "TR",
+      "IW",
+      "AR",
+      "NA",
+      "MS",
+      "DM",
+      "DS",
+      "DP",
+      "DV>",
+      "1FSA",
+      "1FSA",
+      "V>",
+      "D",
+      "OF",
+      "IF",
+      "D"
+    ],
+    "n_codes": 21
+  },
+  {
+    "dream_id": "norms-m_0286",
+    "codes": {
+      "char": [
+        "1FKA",
+        "1MKA",
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [
+        "DS3>",
+        "1FKA"
+      ],
+      "emot": [],
+      "mf": [],
+      "mod": [],
+      "obj": [
+        "HH"
+      ],
+      "act": [
+        "DP"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "1MKA",
+      "1FKA",
+      "DS3>",
+      "1FKA",
+      "HH",
+      "DP",
+      "IQ"
+    ],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "norms-m_0287",
+    "codes": {
+      "char": [
+        "1FSA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M4",
+        "D",
+        "M5",
+        "D"
+      ],
+      "mod": [
+        "T-"
+      ],
+      "obj": [
+        "TR",
+        "ST"
+      ],
+      "act": [
+        "DM"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FSA",
+      "M4",
+      "D",
+      "M5",
+      "D",
+      "T-",
+      "TR",
+      "ST",
+      "DM",
+      "OF"
+    ],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "norms-m_0288",
+    "codes": {
+      "char": [
+        "1FMA",
+        "1MOA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "SD",
+        "D"
+      ],
+      "mf": [
+        "M1",
+        "D"
+      ],
+      "mod": [],
+      "obj": [
+        "TR",
+        "AD",
+        "HH",
+        "CL"
+      ],
+      "act": [
+        "DM",
+        "DP",
+        "1MOA",
+        "M>",
+        "D"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1FMA",
+      "1MOA",
+      "SD",
+      "D",
+      "M1",
+      "D",
+      "TR",
+      "AD",
+      "HH",
+      "CL",
+      "DM",
+      "DP",
+      "1MOA",
+      "M>",
+      "D",
+      "OF",
+      "D"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0289",
+    "codes": {
+      "char": [
+        "1MPА",
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M6",
+        "1MPA"
+      ],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "TR",
+        "AI",
+        "MS"
+      ],
+      "act": [
+        "DM",
+        "DS"
+      ],
+      "set": [
+        "OQ",
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MPА",
+      "1FKA",
+      "M6",
+      "1MPA",
+      "N",
+      "TR",
+      "AI",
+      "MS",
+      "DM",
+      "DS",
+      "OQ",
+      "IF"
+    ],
+    "n_codes": 12
+  },
+  {
+    "dream_id": "norms-m_0290",
+    "codes": {
+      "char": [
+        "1FKA",
+        "2JSA",
+        "1JSA"
+      ],
+      "agg": [
+        "1FKA",
+        "A8>",
+        "1JSA"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "2JSA"
+      ],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "AR",
+        "IW",
+        "CM",
+        "BH"
+      ],
+      "act": [
+        "DS",
+        "1FKA",
+        "P"
+      ],
+      "set": [
+        "IU"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "2JSA",
+      "1JSA",
+      "1FKA",
+      "A8>",
+      "1JSA",
+      "CO",
+      "2JSA",
+      "N",
+      "AR",
+      "IW",
+      "CM",
+      "BH",
+      "DS",
+      "1FKA",
+      "P",
+      "IU"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0291",
+    "codes": {
+      "char": [
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [
+        "DF2>",
+        "1FKA"
+      ],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D"
+      ],
+      "mf": [
+        "M5",
+        "1FKA"
+      ],
+      "mod": [
+        "C-",
+        "T"
+      ],
+      "obj": [
+        "AV",
+        "CL",
+        "CM",
+        "AD"
+      ],
+      "act": [
+        "DM",
+        "DS",
+        "1FKA",
+        "M"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "DF2>",
+      "1FKA",
+      "CO",
+      "D",
+      "M5",
+      "1FKA",
+      "C-",
+      "T",
+      "AV",
+      "CL",
+      "CM",
+      "AD",
+      "DM",
+      "DS",
+      "1FKA",
+      "M",
+      "IF"
+    ],
+    "n_codes": 18
+  },
+  {
+    "dream_id": "norms-m_0292",
+    "codes": {
+      "char": [
+        "1MKA",
+        "1FKA",
+        "1MRC"
+      ],
+      "agg": [],
+      "fri": [
+        "1MKA",
+        "F6>",
+        "D"
+      ],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "AR",
+        "CL"
+      ],
+      "act": [
+        "DM",
+        "1FKA",
+        "V>",
+        "D",
+        "D+1MKA",
+        "P"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "1FKA",
+      "1MRC",
+      "1MKA",
+      "F6>",
+      "D",
+      "CO",
+      "D",
+      "N",
+      "AR",
+      "CL",
+      "DM",
+      "1FKA",
+      "V>",
+      "D",
+      "D+1MKA",
+      "P",
+      "IF"
+    ],
+    "n_codes": 18
+  },
+  {
+    "dream_id": "norms-m_0293",
+    "codes": {
+      "char": [
+        "1MKA",
+        "2JKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "TR"
+      ],
+      "act": [
+        "DM",
+        "DV>",
+        "1MKA",
+        "1MKA",
+        "V>",
+        "D",
+        "DC"
+      ],
+      "set": [
+        "NS"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "2JKA",
+      "CO",
+      "D",
+      "T",
+      "TR",
+      "DM",
+      "DV>",
+      "1MKA",
+      "1MKA",
+      "V>",
+      "D",
+      "DC",
+      "NS"
+    ],
+    "n_codes": 14
+  },
+  {
+    "dream_id": "norms-m_0294",
+    "codes": {
+      "char": [
+        "1MKA",
+        "1MPA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "SD",
+        "D"
+      ],
+      "mf": [
+        "M6",
+        "1MPA"
+      ],
+      "mod": [
+        "S-"
+      ],
+      "obj": [
+        "AE",
+        "CM",
+        "BE"
+      ],
+      "act": [
+        "D+1MKA",
+        "M",
+        "DS",
+        "DC"
+      ],
+      "set": [
+        "OF",
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1MKA",
+      "1MPA",
+      "SD",
+      "D",
+      "M6",
+      "1MPA",
+      "S-",
+      "AE",
+      "CM",
+      "BE",
+      "D+1MKA",
+      "M",
+      "DS",
+      "DC",
+      "OF",
+      "IQ"
+    ],
+    "n_codes": 16
+  },
+  {
+    "dream_id": "norms-m_0295",
+    "codes": {
+      "char": [
+        "1FKA",
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "CO",
+        "D",
+        "SD",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "AV",
+        "CL"
+      ],
+      "act": [
+        "DS",
+        "1FKA",
+        "M",
+        "1FKA",
+        "V>",
+        "1FKA",
+        "DA"
+      ],
+      "set": [
+        "IF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FKA",
+      "1FKA",
+      "CO",
+      "D",
+      "SD",
+      "D",
+      "T",
+      "AV",
+      "CL",
+      "DS",
+      "1FKA",
+      "M",
+      "1FKA",
+      "V>",
+      "1FKA",
+      "DA",
+      "IF"
+    ],
+    "n_codes": 17
+  },
+  {
+    "dream_id": "norms-m_0296",
+    "codes": {
+      "char": [
+        "1FWA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "1FWA",
+        "AP",
+        "D"
+      ],
+      "mf": [],
+      "mod": [
+        "I+",
+        "N"
+      ],
+      "obj": [
+        "NA"
+      ],
+      "act": [
+        "D+1FWA",
+        "M"
+      ],
+      "set": [
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FWA",
+      "AP",
+      "1FWA",
+      "AP",
+      "D",
+      "I+",
+      "N",
+      "NA",
+      "D+1FWA",
+      "M",
+      "OF"
+    ],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "norms-m_0297",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D"
+      ],
+      "mf": [
+        "M3",
+        "D",
+        "M1",
+        "D"
+      ],
+      "mod": [
+        "I+",
+        "T"
+      ],
+      "obj": [
+        "ST",
+        "TR",
+        "BE"
+      ],
+      "act": [
+        "DM",
+        "DV",
+        "DE"
+      ],
+      "set": [
+        "OQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "AP",
+      "D",
+      "M3",
+      "D",
+      "M1",
+      "D",
+      "I+",
+      "T",
+      "ST",
+      "TR",
+      "BE",
+      "DM",
+      "DV",
+      "DE",
+      "OQ"
+    ],
+    "n_codes": 15
+  },
+  {
+    "dream_id": "norms-m_0298",
+    "codes": {
+      "char": [
+        "1IUA"
+      ],
+      "agg": [
+        "1IUA",
+        "A2>",
+        "D"
+      ],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "AP",
+        "D",
+        "AN",
+        "D"
+      ],
+      "mf": [
+        "M1",
+        "D"
+      ],
+      "mod": [
+        "N"
+      ],
+      "obj": [
+        "ST",
+        "AR"
+      ],
+      "act": [
+        "D+1IUA",
+        "M",
+        "DS",
+        "1IUA",
+        "V>",
+        "D"
+      ],
+      "set": [
+        "OQ",
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "1IUA",
+      "1IUA",
+      "A2>",
+      "D",
+      "AP",
+      "D",
+      "AN",
+      "D",
+      "M1",
+      "D",
+      "N",
+      "ST",
+      "AR",
+      "D+1IUA",
+      "M",
+      "DS",
+      "1IUA",
+      "V>",
+      "D",
+      "OQ",
+      "IQ",
+      "D"
+    ],
+    "n_codes": 22
+  },
+  {
+    "dream_id": "norms-m_0299",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [
+        "M2",
+        "D",
+        "M4",
+        "D"
+      ],
+      "mod": [
+        "D-",
+        "S+",
+        "T"
+      ],
+      "obj": [
+        "TR",
+        "NA",
+        "CM",
+        "MS",
+        "AR",
+        "CL"
+      ],
+      "act": [
+        "DM",
+        "DA",
+        "DS",
+        "DP"
+      ],
+      "set": [
+        "IU",
+        "OF"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": [
+        "D"
+      ]
+    },
+    "all_codes_flat": [
+      "M2",
+      "D",
+      "M4",
+      "D",
+      "D-",
+      "S+",
+      "T",
+      "TR",
+      "NA",
+      "CM",
+      "MS",
+      "AR",
+      "CL",
+      "DM",
+      "DA",
+      "DS",
+      "DP",
+      "IU",
+      "OF",
+      "D"
+    ],
+    "n_codes": 20
+  },
+  {
+    "dream_id": "norms-m_0300",
+    "codes": {
+      "char": [
+        "1FWA",
+        "1FKA"
+      ],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [
+        "HA",
+        "D+1FKA"
+      ],
+      "mf": [],
+      "mod": [
+        "T"
+      ],
+      "obj": [
+        "AE"
+      ],
+      "act": [
+        "D+1FWA",
+        "M",
+        "DS",
+        "D+1FKA",
+        "E"
+      ],
+      "set": [
+        "IQ"
+      ],
+      "succ": [],
+      "gf": [],
+      "fail": []
+    },
+    "all_codes_flat": [
+      "1FWA",
+      "1FKA",
+      "HA",
+      "D+1FKA",
+      "T",
+      "AE",
+      "D+1FWA",
+      "M",
+      "DS",
+      "D+1FKA",
+      "E",
+      "IQ"
+    ],
+    "n_codes": 12
+  }
+]

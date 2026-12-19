@@ -1,0 +1,946 @@
+[
+  {
+    "dream_id": "emma_1992-021",
+    "codes": {
+      "char": ["1FO A", "1MA A", "1MC A", "1MI A"],
+      "agg": ["DA7>1MA A", "DA1>1MA A"],
+      "fri": ["DF4>1MI A"],
+      "sex": [],
+      "emot": ["AN, D", "HA, D"],
+      "mf": ["M5, 1MI A"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FO A", "1MA A", "1MC A", "1MI A", "DA7>1MA A", "DA1>1MA A", "DF4>1MI A", "AN, D", "HA, D", "M5, 1MI A"],
+    "n_codes": 10
+  },
+  {
+    "dream_id": "emma_1992-022",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": ["1MK AA2>D", "1MK AA3>1MC A"],
+      "fri": [],
+      "sex": [],
+      "emot": ["SD, D", "AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": ["FL, D"]
+    },
+    "all_codes_flat": ["1MK A", "1MK AA2>D", "1MK AA3>1MC A", "SD, D", "AP, D", "FL, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1992-023",
+    "codes": {
+      "char": ["1MO A", "1FK A", "1FK A", "1MA A", "1ANI"],
+      "agg": ["1MO AA3>D"],
+      "fri": ["DF2>1MO A", "1ANI F6>D"],
+      "sex": [],
+      "emot": ["AP, D", "HA, D"],
+      "mf": ["M1, D"],
+      "gf": [],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1FK A", "1MA A", "1ANI", "1MO AA3>D", "DF2>1MO A", "1ANI F6>D", "AP, D", "HA, D", "M1, D", "SU, D"],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "emma_1992-024",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": ["DF6=1MK A"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "DF6=1MK A", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-025",
+    "codes": {
+      "char": ["1FK A", "1MK A", "1MO A"],
+      "agg": [],
+      "fri": ["1MO AF6>D", "DF2>1MO A"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1MK A", "1MO A", "1MO AF6>D", "DF2>1MO A"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1992-026",
+    "codes": {
+      "char": ["1MO A"],
+      "agg": [],
+      "fri": ["DF1>1MO A"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "DF1>1MO A", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-027",
+    "codes": {
+      "char": ["1MK A", "1MK A"],
+      "agg": [],
+      "fri": ["1MK AS2>D"],
+      "sex": ["1MK AS2>D"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MK A", "1MK AS2>D", "1MK AS2>D"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1992-028",
+    "codes": {
+      "char": ["1MA A", "1FK A", "1FU C"],
+      "agg": ["1MA AA3>D"],
+      "fri": ["1FK AF3>1MA A"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": ["FL, D"]
+    },
+    "all_codes_flat": ["1MA A", "1FK A", "1FU C", "1MA AA3>D", "1FK AF3>1MA A", "FL, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1992-029",
+    "codes": {
+      "char": ["1FK A", "1FK A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M4, D"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1FK A", "M4, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-030",
+    "codes": {
+      "char": ["1FK A", "1MK A", "1MK A"],
+      "agg": ["1FK AA3>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["CO, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1MK A", "1MK A", "1FK AA3>D", "CO, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1992-031",
+    "codes": {
+      "char": ["1MU A", "1MK A", "1MK A", "2JK A"],
+      "agg": [],
+      "fri": ["DF5>1MU A", "DF4>1MU A"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MU A", "1MK A", "1MK A", "2JK A", "DF5>1MU A", "DF4>1MU A", "HA, D"],
+    "n_codes": 7
+  },
+  {
+    "dream_id": "emma_1992-032",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP, D", "HA, D"],
+      "mf": ["M3, D"],
+      "gf": [],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "AP, D", "HA, D", "M3, D", "SU, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1992-033",
+    "codes": {
+      "char": ["1MK A", "1MK A"],
+      "agg": ["1MK AA2>1MK A"],
+      "fri": ["DF6>1MK A"],
+      "sex": [],
+      "emot": ["SD, 1MK A", "AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MK A", "1MK AA2>1MK A", "DF6>1MK A", "SD, 1MK A", "AP, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1992-034",
+    "codes": {
+      "char": ["2JK A", "1FK A"],
+      "agg": [],
+      "fri": ["1FK AF5>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JK A", "1FK A", "1FK AF5>D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-035",
+    "codes": {
+      "char": ["2JK A"],
+      "agg": [],
+      "fri": ["D+2JK AF6="],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": ["SU, D+2JK A"],
+      "fail": []
+    },
+    "all_codes_flat": ["2JK A", "D+2JK AF6=", "SU, D+2JK A"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-036",
+    "codes": {
+      "char": ["1FK A", "1FK A"],
+      "agg": [],
+      "fri": ["1FK AF2>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1FK A", "1FK AF2>D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1992-037",
+    "codes": {
+      "char": ["1MO A", "1MK A", "1FK A", "2JK A", "1FK A", "1ANI"],
+      "agg": [],
+      "fri": ["DF3>2JK A", "DF2>1MK A", "DF2>1FK A"],
+      "sex": [],
+      "emot": ["CO, D", "HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1MK A", "1FK A", "2JK A", "1FK A", "1ANI", "DF3>2JK A", "DF2>1MK A", "DF2>1FK A", "CO, D", "HA, D"],
+    "n_codes": 11
+  },
+  {
+    "dream_id": "emma_1993-001",
+    "codes": {
+      "char": ["1FU A", "1FK A", "1MK A", "1MK A"],
+      "agg": ["1FK AA3>D"],
+      "fri": ["DF5>1FK A"],
+      "sex": [],
+      "emot": ["SD, D", "CO, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": ["FL, D"]
+    },
+    "all_codes_flat": ["1FU A", "1FK A", "1MK A", "1MK A", "1FK AA3>D", "DF5>1FK A", "SD, D", "CO, D", "FL, D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "emma_1993-002",
+    "codes": {
+      "char": ["1MO A", "1FK A", "1MU C"],
+      "agg": [],
+      "fri": ["1MO AF2>D", "DF4>1MU C", "1MO AF6>D"],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1FK A", "1MU C", "1MO AF2>D", "DF4>1MU C", "1MO AF6>D", "AP, D"],
+    "n_codes": 7
+  },
+  {
+    "dream_id": "emma_1993-003",
+    "codes": {
+      "char": ["1MK A", "1FK A", "1MK A"],
+      "agg": ["1MK AA2>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["SD, D", "AP, D"],
+      "mf": ["M1, D"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "1MK A", "1MK AA2>D", "SD, D", "AP, D", "M1, D"],
+    "n_codes": 7
+  },
+  {
+    "dream_id": "emma_1993-004",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": [],
+      "fri": ["DF6>1MK A", "DF6>1FK A"],
+      "sex": ["DS3>1MK A"],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "DF6>1MK A", "DF6>1FK A", "DS3>1MK A", "HA, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1993-005",
+    "codes": {
+      "char": ["1MK A", "2JK A"],
+      "agg": [],
+      "fri": ["1MK AF4>D"],
+      "sex": [],
+      "emot": ["CO, D", "HA, D"],
+      "mf": [],
+      "gf": ["GF, D"],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "2JK A", "1MK AF4>D", "CO, D", "HA, D", "GF, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1993-006",
+    "codes": {
+      "char": ["1MK A", "1FK A", "1FK A"],
+      "agg": ["DA2>1MK A"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AN, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "1FK A", "DA2>1MK A", "AN, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1993-007",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": [],
+      "fri": ["DF1>1MK A", "1FK AF2>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "DF1>1MK A", "1FK AF2>D", "HA, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1993-008",
+    "codes": {
+      "char": ["1MK A", "2FK A", "1MA A"],
+      "agg": ["1MA AA3>D", "DA1>1MA A"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "2FK A", "1MA A", "1MA AA3>D", "DA1>1MA A", "AP, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1993-009",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": [],
+      "fri": ["DF2>1MK A", "1FK AF2>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "DF2>1MK A", "1FK AF2>D"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1993-010",
+    "codes": {
+      "char": ["1MO A"],
+      "agg": [],
+      "fri": ["1MO AF2>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1MO AF2>D", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1993-011",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": [],
+      "fri": ["DF4>1MK A"],
+      "sex": ["DS4=1MK A"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "DF4>1MK A", "DS4=1MK A"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1993-012",
+    "codes": {
+      "char": ["1MK A", "2JK A"],
+      "agg": [],
+      "fri": ["DF4>2JK A"],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": ["M6, 1MK A"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "2JK A", "DF4>2JK A", "AP, D", "M6, 1MK A"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1993-013",
+    "codes": {
+      "char": ["1FK A", "1MA A", "1FU B"],
+      "agg": [],
+      "fri": ["DF4>1FU B", "1MA AF4>1FK A"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1MA A", "1FU B", "DF4>1FU B", "1MA AF4>1FK A"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1993-014",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": ["GF, D"],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["HA, D", "GF, D"],
+    "n_codes": 2
+  },
+  {
+    "dream_id": "emma_1993-015",
+    "codes": {
+      "char": ["1MK A", "1FK A", "2JK A"],
+      "agg": [],
+      "fri": ["DF2>1MK A", "DF4>2JK A"],
+      "sex": [],
+      "emot": [],
+      "mf": ["M6, 2JK A"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "2JK A", "DF2>1MK A", "DF4>2JK A", "M6, 2JK A"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1993-016",
+    "codes": {
+      "char": ["1MK A", "1FU C"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FU C", "AP, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1993-017",
+    "codes": {
+      "char": ["1MK A", "2JK A"],
+      "agg": [],
+      "fri": ["DF6>1MK A", "1MK AF6=D"],
+      "sex": ["DS3>1MK A"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "2JK A", "DF6>1MK A", "1MK AF6=D", "DS3>1MK A"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1994-001",
+    "codes": {
+      "char": ["1FK A"],
+      "agg": [],
+      "fri": ["1FK AF4>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1FK AF4>D", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-002",
+    "codes": {
+      "char": ["1MK A", "1MO A", "1FK A"],
+      "agg": [],
+      "fri": ["1MO AF2>D", "DF2>1MO A"],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": ["M1, D"],
+      "gf": [],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MO A", "1FK A", "1MO AF2>D", "DF2>1MO A", "AP, D", "M1, D", "SU, D"],
+    "n_codes": 8
+  },
+  {
+    "dream_id": "emma_1994-003",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": ["DA2>1MK A"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AN, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "DA2>1MK A", "AN, D"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1994-004",
+    "codes": {
+      "char": ["1MO A"],
+      "agg": [],
+      "fri": ["1MO AF2>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1MO AF2>D", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-005",
+    "codes": {
+      "char": ["1MK A", "1FK A", "1FK A"],
+      "agg": [],
+      "fri": ["DF2>1MK A", "DF2>1FK A"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "1FK A", "DF2>1MK A", "DF2>1FK A"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1994-006",
+    "codes": {
+      "char": ["1MO A", "1MK A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1MK A", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-007",
+    "codes": {
+      "char": ["1MK A", "2JK A"],
+      "agg": [],
+      "fri": ["DF5>1MK A"],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": ["FL, D"]
+    },
+    "all_codes_flat": ["1MK A", "2JK A", "DF5>1MK A", "AP, D", "FL, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1994-008",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": ["DF6=1MK A"],
+      "sex": ["DS4=1MK A"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "DF6=1MK A", "DS4=1MK A"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-009",
+    "codes": {
+      "char": ["1FK A", "2FU C"],
+      "agg": [],
+      "fri": ["1FK AF5>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": ["FL, D"]
+    },
+    "all_codes_flat": ["1FK A", "2FU C", "1FK AF5>D", "FL, D"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1994-010",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": ["DF6=1MK A", "DS3=1MK A"],
+      "sex": ["DS3=1MK A"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "DF6=1MK A", "DS3=1MK A", "DS3=1MK A"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1994-011",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": ["1MK AF4>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MK AF4>D", "HA, D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-012",
+    "codes": {
+      "char": ["2JK A", "1MK A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": ["M6, 1MK A"],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["2JK A", "1MK A", "M6, 1MK A"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1994-013",
+    "codes": {
+      "char": ["1FK A", "1MA A", "1FU B"],
+      "agg": [],
+      "fri": ["1MA AF4>1FK A", "DF4>1FU B"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1MA A", "1FU B", "1MA AF4>1FK A", "DF4>1FU B"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1994-014",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": ["GF, D"],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["HA, D", "GF, D"],
+    "n_codes": 2
+  },
+  {
+    "dream_id": "emma_1994-015",
+    "codes": {
+      "char": ["1MK A", "1FK A", "2JK A"],
+      "agg": [],
+      "fri": ["1FK AF5>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": ["GF, D"],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "2JK A", "1FK AF5>D", "GF, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1994-016",
+    "codes": {
+      "char": ["1MA A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["AP, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MA A", "AP, D"],
+    "n_codes": 2
+  },
+  {
+    "dream_id": "emma_1994-017",
+    "codes": {
+      "char": ["1MK A", "2JU A"],
+      "agg": [],
+      "fri": ["1MK AF6>D"],
+      "sex": ["DS3>1MK A"],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "2JU A", "1MK AF6>D", "DS3>1MK A"],
+    "n_codes": 4
+  },
+  {
+    "dream_id": "emma_1995-001",
+    "codes": {
+      "char": ["1FK A"],
+      "agg": [],
+      "fri": ["1FK AF4>D", "1FK AF5>D"],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1FK A", "1FK AF4>D", "1FK AF5>D"],
+    "n_codes": 3
+  },
+  {
+    "dream_id": "emma_1995-002",
+    "codes": {
+      "char": ["1MA A", "1FK A", "1MO A"],
+      "agg": [],
+      "fri": ["1MO AF4>D", "1MO AF6>D"],
+      "sex": [],
+      "emot": ["AP, D", "HA, D"],
+      "mf": ["M1, D"],
+      "gf": [],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MA A", "1FK A", "1MO A", "1MO AF4>D", "1MO AF6>D", "AP, D", "HA, D", "M1, D", "SU, D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "emma_1995-003",
+    "codes": {
+      "char": ["1MK A", "1FK A"],
+      "agg": ["1MK AA3>1FK A", "DA2>1FK A"],
+      "fri": [],
+      "sex": [],
+      "emot": ["AN, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1FK A", "1MK AA3>1FK A", "DA2>1FK A", "AN, D"],
+    "n_codes": 5
+  },
+  {
+    "dream_id": "emma_1995-004",
+    "codes": {
+      "char": ["1MK A"],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": ["CO, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "CO, D"],
+    "n_codes": 2
+  },
+  {
+    "dream_id": "emma_1995-005",
+    "codes": {
+      "char": ["1MK A", "1MK A", "1MK A"],
+      "agg": ["1MK AA3>D"],
+      "fri": ["DF4>1MK A"],
+      "sex": [],
+      "emot": ["AP, D", "HA, D"],
+      "mf": ["M1, D"],
+      "gf": [],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MK A", "1MK A", "1MK AA3>D", "DF4>1MK A", "AP, D", "HA, D", "M1, D", "SU, D"],
+    "n_codes": 9
+  },
+  {
+    "dream_id": "emma_1995-006",
+    "codes": {
+      "char": ["1MO A", "1FK A"],
+      "agg": [],
+      "fri": ["1MO AF5>D"],
+      "sex": [],
+      "emot": ["HA, D"],
+      "mf": [],
+      "gf": ["GF, D"],
+      "succ": ["SU, D"],
+      "fail": []
+    },
+    "all_codes_flat": ["1MO A", "1FK A", "1MO AF5>D", "HA, D", "GF, D", "SU, D"],
+    "n_codes": 6
+  },
+  {
+    "dream_id": "emma_1995-007",
+    "codes": {
+      "char": [],
+      "agg": [],
+      "fri": [],
+      "sex": [],
+      "emot": [],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": [],
+    "n_codes": 0
+  },
+  {
+    "dream_id": "emma_1995-008",
+    "codes": {
+      "char": ["1MK A", "1MK A", "1MA A", "2JK A"],
+      "agg": ["1MA AA3>D"],
+      "fri": [],
+      "sex": [],
+      "emot": ["SD, D"],
+      "mf": [],
+      "gf": [],
+      "succ": [],
+      "fail": []
+    },
+    "all_codes_flat": ["1MK A", "1MK A", "1MA A", "2JK A", "1MA AA3>D", "SD, D"],
+    "n_codes": 6
+  }
+]

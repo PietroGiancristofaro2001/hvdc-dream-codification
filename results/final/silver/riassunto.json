@@ -1,0 +1,724 @@
+{
+  "silver": 17585,
+  "insiemi": {
+    "tutto il silver": 17585,
+    "fuori dal campione": 7585,
+    "hold-out TAPT, fuori dal campione": 377
+  },
+  "sistemi": {
+    "gemma3_v1_tapt": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.07944270685243104,
+          "codici_per_sogno": 21.182371339209553,
+          "codici_conformi": 0.9954495667021037,
+          "hcs": 0.9977299992418465,
+          "sogni_senza_violazioni": 0.9865794711401763
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.08121292023731048,
+          "codici_per_sogno": 22.16229400131839,
+          "codici_conformi": 0.9947947959857467,
+          "hcs": 0.9983296374161219,
+          "sogni_senza_violazioni": 0.9885299934080422
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.09018567639257294,
+          "codici_per_sogno": 21.80371352785146,
+          "codici_conformi": 0.9951338199513382,
+          "hcs": 0.9992108897218386,
+          "sogni_senza_violazioni": 0.9893899204244032
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.11974110032362459,
+          "codici_per_sogno": 25.091423948220065,
+          "codici_conformi": 0.9945023054847967,
+          "hcs": 0.9984441199703186,
+          "sogni_senza_violazioni": 0.9902912621359223
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.10625620655412116,
+          "codici_per_sogno": 27.759682224428996,
+          "codici_conformi": 0.9949559991414466,
+          "hcs": 0.9992266047950503,
+          "sogni_senza_violazioni": 0.9910625620655412
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.012738853503184714,
+          "codici_per_sogno": 21.94267515923567,
+          "codici_conformi": 0.9965166908563134,
+          "hcs": 0.9943906170321265,
+          "sogni_senza_violazioni": 0.9617834394904459
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.018666666666666668,
+          "codici_per_sogno": 15.029333333333334,
+          "codici_conformi": 0.9959190915542938,
+          "hcs": 0.9996963255390222,
+          "sogni_senza_violazioni": 0.9973333333333333
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.007556675062972292,
+          "codici_per_sogno": 18.511335012594458,
+          "codici_conformi": 0.9956456660770173,
+          "hcs": 0.9995391705069124,
+          "sogni_senza_violazioni": 0.9974811083123426
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.09418837675350701,
+          "codici_per_sogno": 23.26185704742819,
+          "codici_conformi": 0.9957212187347443,
+          "hcs": 0.9973500987218124,
+          "sogni_senza_violazioni": 0.9812959251837008
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.07608695652173914,
+          "codici_per_sogno": 18.76086956521739,
+          "codici_conformi": 0.9959443800695249,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.055944055944055944,
+          "codici_per_sogno": 15.0,
+          "codici_conformi": 0.9962703962703963,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.09230769230769231,
+          "codici_per_sogno": 21.346153846153847,
+          "codici_conformi": 0.9963963963963964,
+          "hcs": 0.9968944099378882,
+          "sogni_senza_violazioni": 0.9769230769230769
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.0014104372355430183,
+          "codici_per_sogno": 9.479548660084626,
+          "codici_conformi": 0.9910727570302038,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.056239015817223195,
+          "codici_per_sogno": 22.288224956063267,
+          "codici_conformi": 0.9927456237186564,
+          "hcs": 0.9968412740194789,
+          "sogni_senza_violazioni": 0.9753954305799648
+        }
+      }
+    },
+    "gemma3_v2": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.01017912994029002,
+          "codici_per_sogno": 14.592550469149844,
+          "codici_conformi": 0.9962511203772262,
+          "hcs": 0.9977368549541763,
+          "sogni_senza_violazioni": 0.9916974694341768
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.003955174686882004,
+          "codici_per_sogno": 12.267106130520764,
+          "codici_conformi": 0.996109451239172,
+          "hcs": 0.9980260296430125,
+          "sogni_senza_violazioni": 0.9911667765326302
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.007957559681697613,
+          "codici_per_sogno": 11.923076923076923,
+          "codici_conformi": 0.9959955506117909,
+          "hcs": 0.9993105825577387,
+          "sogni_senza_violazioni": 0.9946949602122016
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.0024271844660194173,
+          "codici_per_sogno": 10.173948220064725,
+          "codici_conformi": 0.9954671968190855,
+          "hcs": 0.9983391212441491,
+          "sogni_senza_violazioni": 0.9931229773462783
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.0009930486593843098,
+          "codici_per_sogno": 9.66137040714995,
+          "codici_conformi": 0.9952718676122931,
+          "hcs": 0.9991178323881538,
+          "sogni_senza_violazioni": 0.9930486593843099
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.006369426751592357,
+          "codici_per_sogno": 18.9171974522293,
+          "codici_conformi": 0.998989898989899,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.008,
+          "codici_per_sogno": 13.549333333333333,
+          "codici_conformi": 0.9962605786262547,
+          "hcs": 0.9967260822117133,
+          "sogni_senza_violazioni": 0.984
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 9.574307304785894,
+          "codici_conformi": 0.9965798474085766,
+          "hcs": 0.9991449337323642,
+          "sogni_senza_violazioni": 0.9949622166246851
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.0033400133600534404,
+          "codici_per_sogno": 14.666666666666666,
+          "codici_conformi": 0.9964018946984878,
+          "hcs": 0.9968891878257945,
+          "sogni_senza_violazioni": 0.9886439545758183
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 14.847826086956522,
+          "codici_conformi": 0.9948755490483162,
+          "hcs": 0.9987819732034104,
+          "sogni_senza_violazioni": 0.9891304347826086
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 11.895104895104895,
+          "codici_conformi": 0.9976484420928865,
+          "hcs": 0.9989258861439313,
+          "sogni_senza_violazioni": 0.993006993006993
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.007692307692307693,
+          "codici_per_sogno": 16.646153846153847,
+          "codici_conformi": 0.9981515711645101,
+          "hcs": 0.994492525570417,
+          "sogni_senza_violazioni": 0.9769230769230769
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 8.827926657263752,
+          "codici_conformi": 0.9936092027480428,
+          "hcs": 0.9993567063364426,
+          "sogni_senza_violazioni": 0.997179125528914
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.022847100175746926,
+          "codici_per_sogno": 21.590509666080845,
+          "codici_conformi": 0.9973137973137973,
+          "hcs": 0.9972626422705662,
+          "sogni_senza_violazioni": 0.9806678383128296
+        }
+      }
+    },
+    "t5gemma2_v1_tapt": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.032812055729314754,
+          "codici_per_sogno": 22.09877736707421,
+          "codici_conformi": 0.9953654977908273,
+          "hcs": 0.996179868552017,
+          "sogni_senza_violazioni": 0.9785612738129087
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.03150955833882663,
+          "codici_per_sogno": 23.0704021094265,
+          "codici_conformi": 0.9955482916069011,
+          "hcs": 0.9962510822510823,
+          "sogni_senza_violazioni": 0.9781147000659196
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.04509283819628647,
+          "codici_per_sogno": 22.546419098143236,
+          "codici_conformi": 0.9977647058823529,
+          "hcs": 0.997154543837809,
+          "sogni_senza_violazioni": 0.9946949602122016
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.0505663430420712,
+          "codici_per_sogno": 26.598705501618124,
+          "codici_conformi": 0.9954069838179828,
+          "hcs": 0.9960809928151535,
+          "sogni_senza_violazioni": 0.9728964401294499
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.03574975173783516,
+          "codici_per_sogno": 28.657398212512412,
+          "codici_conformi": 0.9940397809966041,
+          "hcs": 0.9978878551672115,
+          "sogni_senza_violazioni": 0.9821251241310824
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.025477707006369428,
+          "codici_per_sogno": 21.273885350318473,
+          "codici_conformi": 0.9976047904191617,
+          "hcs": 0.9910669975186104,
+          "sogni_senza_violazioni": 0.9745222929936306
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.0026666666666666666,
+          "codici_per_sogno": 16.197333333333333,
+          "codici_conformi": 0.9939084622983207,
+          "hcs": 0.9961325966850829,
+          "sogni_senza_violazioni": 0.9866666666666667
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 18.042821158690177,
+          "codici_conformi": 0.9956722043836381,
+          "hcs": 0.9983792544570502,
+          "sogni_senza_violazioni": 0.9899244332493703
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.041416165664662656,
+          "codici_per_sogno": 24.034068136272545,
+          "codici_conformi": 0.9968314850329358,
+          "hcs": 0.9949357591672138,
+          "sogni_senza_violazioni": 0.9686038744154977
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.010869565217391304,
+          "codici_per_sogno": 19.358695652173914,
+          "codici_conformi": 0.9966311061201573,
+          "hcs": 0.9964695498676082,
+          "sogni_senza_violazioni": 0.9891304347826086
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.013986013986013986,
+          "codici_per_sogno": 16.433566433566433,
+          "codici_conformi": 0.997872340425532,
+          "hcs": 0.9992846924177397,
+          "sogni_senza_violazioni": 0.993006993006993
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.03076923076923077,
+          "codici_per_sogno": 22.376923076923077,
+          "codici_conformi": 0.9955311103471983,
+          "hcs": 0.9968733715476811,
+          "sogni_senza_violazioni": 0.9769230769230769
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 9.478138222849083,
+          "codici_conformi": 0.9947916666666666,
+          "hcs": 0.9956861687786466,
+          "sogni_senza_violazioni": 0.995768688293371
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.007029876977152899,
+          "codici_per_sogno": 23.40597539543058,
+          "codici_conformi": 0.9958702507884066,
+          "hcs": 0.9962487899322362,
+          "sogni_senza_violazioni": 0.9771528998242531
+        }
+      }
+    },
+    "t5gemma2_v2": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.013875462041512653,
+          "codici_per_sogno": 17.64543645152118,
+          "codici_conformi": 0.9964936592597367,
+          "hcs": 0.9980054821992012,
+          "sogni_senza_violazioni": 0.9899914700028434
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.005141727092946605,
+          "codici_per_sogno": 15.928938694792354,
+          "codici_conformi": 0.9963582489798959,
+          "hcs": 0.9984937983785412,
+          "sogni_senza_violazioni": 0.992748846407383
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.002652519893899204,
+          "codici_per_sogno": 15.254641909814323,
+          "codici_conformi": 0.9986089375760737,
+          "hcs": 0.997782090379817,
+          "sogni_senza_violazioni": 0.9920424403183024
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.0052588996763754045,
+          "codici_per_sogno": 16.13915857605178,
+          "codici_conformi": 0.9959394425506316,
+          "hcs": 0.9991169977924945,
+          "sogni_senza_violazioni": 0.9939320388349514
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.0029791459781529296,
+          "codici_per_sogno": 16.809334657398214,
+          "codici_conformi": 0.9951556684586755,
+          "hcs": 0.9995064165844028,
+          "sogni_senza_violazioni": 0.9960278053624627
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.006369426751592357,
+          "codici_per_sogno": 21.471337579617835,
+          "codici_conformi": 0.9979234648472264,
+          "hcs": 0.9989299090422686,
+          "sogni_senza_violazioni": 0.9872611464968153
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 13.701333333333332,
+          "codici_conformi": 0.996691319579603,
+          "hcs": 0.9981994958588405,
+          "sogni_senza_violazioni": 0.992
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 9.42065491183879,
+          "codici_conformi": 0.9943850267379679,
+          "hcs": 0.9986449864498645,
+          "sogni_senza_violazioni": 0.9974811083123426
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.004676018704074816,
+          "codici_per_sogno": 16.51436205744823,
+          "codici_conformi": 0.9968449154599143,
+          "hcs": 0.9973442598072692,
+          "sogni_senza_violazioni": 0.9886439545758183
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.021739130434782608,
+          "codici_per_sogno": 18.01086956521739,
+          "codici_conformi": 0.995775497887749,
+          "hcs": 0.9988776655443322,
+          "sogni_senza_violazioni": 0.9891304347826086
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.027972027972027972,
+          "codici_per_sogno": 15.27972027972028,
+          "codici_conformi": 0.9977116704805492,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.023076923076923078,
+          "codici_per_sogno": 22.307692307692307,
+          "codici_conformi": 0.996551724137931,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 8.921015514809591,
+          "codici_conformi": 0.9973122529644268,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.01054481546572935,
+          "codici_per_sogno": 23.24780316344464,
+          "codici_conformi": 0.9975808890232839,
+          "hcs": 0.9951980792316927,
+          "sogni_senza_violazioni": 0.9806678383128296
+        }
+      }
+    },
+    "gemma4_v1_tapt": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.047142450952516346,
+          "codici_per_sogno": 11.914358828547057,
+          "codici_conformi": 0.9964489246541998,
+          "hcs": 0.9969477618188599,
+          "sogni_senza_violazioni": 0.9900483366505545
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.033487145682267634,
+          "codici_per_sogno": 9.543968358602505,
+          "codici_conformi": 0.9964083933085605,
+          "hcs": 0.9973170922763591,
+          "sogni_senza_violazioni": 0.9924851680949242
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.029177718832891247,
+          "codici_per_sogno": 9.427055702917771,
+          "codici_conformi": 0.9971862689926843,
+          "hcs": 0.9996143463170073,
+          "sogni_senza_violazioni": 0.9973474801061007
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.023462783171521034,
+          "codici_per_sogno": 8.358818770226538,
+          "codici_conformi": 0.9969994676474858,
+          "hcs": 0.9976115514059277,
+          "sogni_senza_violazioni": 0.9931229773462783
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.03574975173783516,
+          "codici_per_sogno": 8.13803376365442,
+          "codici_conformi": 0.9954850518608908,
+          "hcs": 0.9994591671173607,
+          "sogni_senza_violazioni": 0.9960278053624627
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.07643312101910828,
+          "codici_per_sogno": 17.14012738853503,
+          "codici_conformi": 0.998513563730955,
+          "hcs": 0.9993324432576769,
+          "sogni_senza_violazioni": 0.9936305732484076
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.07466666666666667,
+          "codici_per_sogno": 11.901333333333334,
+          "codici_conformi": 0.9979834192247368,
+          "hcs": 0.9971613949716139,
+          "sogni_senza_violazioni": 0.9946666666666667
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.030226700251889168,
+          "codici_per_sogno": 5.18639798488665,
+          "codici_conformi": 0.9995143273433705,
+          "hcs": 0.9993368700265252,
+          "sogni_senza_violazioni": 0.9974811083123426
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.028724114896459586,
+          "codici_per_sogno": 8.641282565130261,
+          "codici_conformi": 0.9964440321583179,
+          "hcs": 0.997249312328082,
+          "sogni_senza_violazioni": 0.9879759519038076
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.010869565217391304,
+          "codici_per_sogno": 10.01086956521739,
+          "codici_conformi": 1.0,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.04195804195804196,
+          "codici_per_sogno": 7.3426573426573425,
+          "codici_conformi": 0.9952380952380953,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.007692307692307693,
+          "codici_per_sogno": 10.907692307692308,
+          "codici_conformi": 0.9964739069111425,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.023977433004231313,
+          "codici_per_sogno": 8.643159379407617,
+          "codici_conformi": 0.9923302872062664,
+          "hcs": 0.9990157480314961,
+          "sogni_senza_violazioni": 0.997179125528914
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.070298769771529,
+          "codici_per_sogno": 20.123022847100177,
+          "codici_conformi": 0.9961572052401747,
+          "hcs": 0.9913914540616685,
+          "sogni_senza_violazioni": 0.9789103690685413
+        }
+      }
+    },
+    "gemma4_v2": {
+      "generati": 17585,
+      "insiemi": {
+        "tutto il silver": {
+          "sogni": 17585,
+          "non_parsati": 0.03463178845607051,
+          "codici_per_sogno": 10.53835655388115,
+          "codici_conformi": 0.9978145555993244,
+          "hcs": 0.9983384037438091,
+          "sogni_senza_violazioni": 0.9941427352857549
+        },
+        "fuori dal campione": {
+          "sogni": 7585,
+          "non_parsati": 0.025181278839815423,
+          "codici_per_sogno": 8.713117996044826,
+          "codici_conformi": 0.9976395466719121,
+          "hcs": 0.9983168055809049,
+          "sogni_senza_violazioni": 0.9945945945945946
+        },
+        "hold-out TAPT, fuori dal campione": {
+          "sogni": 377,
+          "non_parsati": 0.021220159151193633,
+          "codici_per_sogno": 8.586206896551724,
+          "codici_conformi": 0.9993821439604572,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        }
+      },
+      "collezioni": {
+        "Barb Sanders": {
+          "sogni": 2472,
+          "non_parsati": 0.020226537216828478,
+          "codici_per_sogno": 8.110032362459547,
+          "codici_conformi": 0.9988527533918595,
+          "hcs": 0.9996762007555315,
+          "sogni_senza_violazioni": 0.9979773462783171
+        },
+        "Barb Sanders #2": {
+          "sogni": 1007,
+          "non_parsati": 0.023833167825223437,
+          "codici_per_sogno": 8.014895729890764,
+          "codici_conformi": 0.9961590880931731,
+          "hcs": 0.9993304767005892,
+          "sogni_senza_violazioni": 0.9960278053624627
+        },
+        "College women, late 1940s": {
+          "sogni": 157,
+          "non_parsati": 0.03184713375796178,
+          "codici_per_sogno": 17.936305732484076,
+          "codici_conformi": 0.9989346590909091,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Dorothea: 53 years of dreams": {
+          "sogni": 375,
+          "non_parsati": 0.048,
+          "codici_per_sogno": 9.978666666666667,
+          "codici_conformi": 0.9970603955104222,
+          "hcs": 0.9986251145737856,
+          "sogni_senza_violazioni": 0.9946666666666667
+        },
+        "Emma: 48 years of dreams": {
+          "sogni": 397,
+          "non_parsati": 0.015113350125944584,
+          "codici_per_sogno": 5.146095717884131,
+          "codici_conformi": 0.996084189916789,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Kenneth": {
+          "sogni": 1497,
+          "non_parsati": 0.02338009352037408,
+          "codici_per_sogno": 6.845691382765531,
+          "codici_conformi": 0.9967798594847775,
+          "hcs": 0.9966501602097291,
+          "sogni_senza_violazioni": 0.9899799599198397
+        },
+        "Madeline 2: College Dorms": {
+          "sogni": 92,
+          "non_parsati": 0.010869565217391304,
+          "codici_per_sogno": 6.956521739130435,
+          "codici_conformi": 0.996875,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 3: Off-Campus": {
+          "sogni": 143,
+          "non_parsati": 0.006993006993006993,
+          "codici_per_sogno": 5.664335664335664,
+          "codici_conformi": 0.9975308641975309,
+          "hcs": 1.0,
+          "sogni_senza_violazioni": 1.0
+        },
+        "Madeline 4: After College": {
+          "sogni": 130,
+          "non_parsati": 0.0,
+          "codici_per_sogno": 8.153846153846153,
+          "codici_conformi": 0.9971698113207547,
+          "hcs": 0.9987046632124352,
+          "sogni_senza_violazioni": 0.9923076923076923
+        },
+        "Norman: a child molester": {
+          "sogni": 709,
+          "non_parsati": 0.018335684062059238,
+          "codici_per_sogno": 7.992947813822285,
+          "codici_conformi": 0.9968237162519852,
+          "hcs": 0.9996581196581197,
+          "sogni_senza_violazioni": 0.998589562764457
+        },
+        "Pegasus: a factory worker": {
+          "sogni": 569,
+          "non_parsati": 0.06678383128295255,
+          "codici_per_sogno": 18.736379613356767,
+          "codici_conformi": 0.9979364037144733,
+          "hcs": 0.9929913985345652,
+          "sogni_senza_violazioni": 0.9771528998242531
+        }
+      }
+    }
+  }
+}

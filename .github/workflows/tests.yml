@@ -1,0 +1,20 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      # le librerie di training in versione CPU: i test di finetune, selftrain e xai le importano.
+      # bitsandbytes, triton e nvidia-* servono solo con una GPU e restano fuori.
+      - run: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[dev]" transformers==5.20.2 tokenizers==0.23.3 peft==0.21.2 accelerate==1.15.0 datasets==5.1.0 sentencepiece==0.2.2 huggingface_hub==2.2.0 safetensors==0.8.0 outlines==1.3.3 torchao==0.18.0
+      # senza DreamBank i test che leggono il corpus vengono saltati, ciascuno col suo motivo
+      - run: python -m pytest tests -q -rs

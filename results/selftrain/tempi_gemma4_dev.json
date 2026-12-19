@@ -1,0 +1,11 @@
+{
+  "secondi_per_sogno": {
+    "greedy": 1.6375687485155852,
+    "punteggio": 0.2258571567742721,
+    "campioni": 8.005518793195918
+  },
+  "sogni": 276,
+  "campioni": 5,
+  "scheda": "NVIDIA A40",
+  "checkpoint": "lr 0.0002 r 16 epoca 7"
+}

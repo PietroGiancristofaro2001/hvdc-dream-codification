@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "proporzioni": {
+    "train": 0.65,
+    "dev": 0.15,
+    "test": 0.2
+  },
+  "categorie_di_stratificazione": [
+    "char",
+    "fri",
+    "agg",
+    "sex",
+    "emot",
+    "mf",
+    "succ",
+    "gf",
+    "fail"
+  ],
+  "sha256": {
+    "train": "2fdcc8ccfde36fac5de991574eaae7d1c7234a4c21451e24a7127073631ecc7e",
+    "dev": "4c1b45c47ab7c01bedffe96aa456f428254334961bc1feb00177ad44c54cfeee",
+    "test": "c04d9b8bb352b238b678a5153b77b1df58aa981efd0ddc5da4f41969e80dbca5"
+  },
+  "nota": "Rigenerare lo split cambia questi checksum e rende incomparabili tutte le metriche calcolate prima. Il test non va aperto fino alla Sessione 18."
+}

@@ -1,0 +1,31 @@
+# Dipendenze della sola parte GPU (spike Sessione 8, addestramento Sessioni 12-16).
+# Non servono per la pipeline dati, che gira ovunque con le dipendenze del pacchetto.
+#
+#   pip install -r requirements-gpu.txt
+#
+# Su Kaggle transformers e torch ci sono gia': installare solo cio' che manca
+# evita di scaricare una torch che poi non corrisponde alla CUDA dell'immagine.
+
+# >=5.10 non e' cautela: gemma-4-12B dichiara model_type "gemma4_unified", che
+# le versioni precedenti non riconoscono e rifiutano gia' in AutoConfig. Il
+# checkpoint e' stato salvato con la 5.10.0.dev0. L'immagine Kaggle ne monta
+# una 5.0.0, e con un vincolo piu' lasco pip la considera valida e non aggiorna.
+transformers>=5.10
+accelerate>=1.0
+peft>=0.14
+bitsandbytes>=0.45
+datasets>=3.0
+sentencepiece
+outlines>=0.1
+huggingface_hub>=0.28
+
+# torchao non serve a questo progetto, ma l'immagine Kaggle ne monta la 0.10.0 e
+# transformers 5.17 rifiuta tutto cio' che sta sotto la 0.16: il caricamento dei
+# pesi NON quantizzati -- quello della fusione dell'adapter -- muore con un
+# ImportError. Scoperto allo smoke run della Sessione 12, dopo che il resto del
+# ciclo era gia' passato.
+#
+# Il vincolo e' scritto qui perche' pip lo faccia rispettare, ma la via piu'
+# pulita su Kaggle e' toglierlo del tutto (`pip uninstall -y torchao`): assente,
+# transformers salta il controllo invece di trovarne una versione vecchia.
+torchao>=0.16

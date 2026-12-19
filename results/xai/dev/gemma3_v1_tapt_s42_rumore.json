@@ -1,0 +1,19 @@
+{
+  "sogni": 30,
+  "confronti": 1068,
+  "rumore": {
+    "mediana": 0.011021405458450317,
+    "p95": 0.08885312080383301,
+    "massimo": 0.2679290175437927
+  },
+  "occlusione_abs": {
+    "mediana": 0.022748708724975586,
+    "p95": 0.2911052703857422
+  },
+  "occlusione_migliore": {
+    "mediana": 3.466769218444824,
+    "p5": 0.19985589385032654
+  },
+  "quota_occlusioni_sopra_p95_rumore": 0.2050464697480905,
+  "quota_migliori_sopra_p95_rumore": 0.9625468164794008
+}

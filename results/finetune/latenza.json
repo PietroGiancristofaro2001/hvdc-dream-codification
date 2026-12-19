@@ -1,0 +1,59 @@
+{
+  "gemma3": {
+    "libero_1": {
+      "secondi_per_sogno": 4.3697615444660185,
+      "secondi_per_token": 0.04961409644582479,
+      "token_per_sogno": 88.075
+    },
+    "libero_8": {
+      "secondi_per_sogno": 1.1365553200244904,
+      "secondi_per_token": 0.012610877337303638,
+      "token_per_sogno": 90.125
+    },
+    "vincolato": {
+      "secondi_per_sogno": 32.16871436834335,
+      "secondi_per_token": 0.3683792083406052,
+      "token_per_sogno": 87.325
+    },
+    "rapporto_per_token": 7.4248899955852306,
+    "scheda": "NVIDIA A40"
+  },
+  "t5gemma2": {
+    "libero_1": {
+      "secondi_per_sogno": 4.968079274892807,
+      "secondi_per_token": 0.05703879764515278,
+      "token_per_sogno": 87.1
+    },
+    "libero_8": {
+      "secondi_per_sogno": 1.0110270380973816,
+      "secondi_per_token": 0.011617662029271838,
+      "token_per_sogno": 87.025
+    },
+    "vincolato": {
+      "secondi_per_sogno": 32.04231164455414,
+      "secondi_per_token": 0.37998590743615934,
+      "token_per_sogno": 84.325
+    },
+    "rapporto_per_token": 6.661884947156683,
+    "scheda": "NVIDIA A40"
+  },
+  "gemma4": {
+    "libero_1": {
+      "secondi_per_sogno": 7.714740097522736,
+      "secondi_per_token": 0.07904446821232311,
+      "token_per_sogno": 97.6
+    },
+    "libero_8": {
+      "secondi_per_sogno": 1.5520982027053833,
+      "secondi_per_token": 0.019572486793258303,
+      "token_per_sogno": 79.3
+    },
+    "vincolato": {
+      "secondi_per_sogno": 31.815465021133424,
+      "secondi_per_token": 0.39608422061790755,
+      "token_per_sogno": 80.325
+    },
+    "rapporto_per_token": 5.010903730213946,
+    "scheda": "NVIDIA A40"
+  }
+}
